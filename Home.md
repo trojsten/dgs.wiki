@@ -47,7 +47,7 @@ Na všetky fyzikálne jednotky používame package `siunitx`. Všetky fyzikálne
 ### Obrázky
 Momentálne používame mierne nešťastnú custom syntax:
 
-`@P{názov bez prípony}{prípona pre PDF}{prípona pre web}{výška obrázka pre PDF}{popis}{label}`
+    @P{názov bez prípony}{prípona pre PDF}{prípona pre web}{výška obrázka pre PDF}{popis}{label}
 
 Časom by z toho chcelo byť niečo štandardné. Problémy však sú s viacerými vecami, kvôli ktorým to asi nepôjde:
 
@@ -71,7 +71,7 @@ Ak chceš vytvoriť na rovnici label, vyzerá to takto:
 
     $$E = mc^2$$ {#eq:emc2}
 
-A následne sa na ňu môže odkázať v ďalšom texte.
+A následne sa na ňu môžeš odkázať v ďalšom texte.
 
     Ako sme videli v rovnici {@eq:mc2}, ...
 
