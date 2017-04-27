@@ -9,7 +9,7 @@ Tento návod sa ti bude pravdepodobne hodiť aj neskôr pri písaní akejkoľvek
 
 ## Zlomky
 
-Na zlomky sa používa makro `$\frac{čitateľ}{menovateľ}$`. Oba výrazy môžu samozrejme obsahovať ďalšie vnorené konštrukcie alebo aj [[SI jednotky]]
+Na zlomky sa používa makro `$\frac{čitateľ}{menovateľ}$`. Oba výrazy môžu samozrejme obsahovať ďalšie vnorené konštrukcie alebo aj [[SI jednotky]].
 
 ## Zátvorky
 Zátvorky vo výrazoch píšeme vždy okrúhle. Aby sa vysádzali správne veľké, treba používať príkazy `\left(` a `\right)`.
