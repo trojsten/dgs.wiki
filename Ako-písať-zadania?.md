@@ -23,7 +23,7 @@ Pre `PNG`, `JPG`
 - *musí* sa dať nastaviť výška pre PDF
 - *musia* byť podporované rôzne typy súborov pre rôzne targety
 - *musí* byť protected, teda neexistencia súboru ho nesmie zhodiť
-- možno custom filter, uvidíme
+- možno to skončí ako custom filter, ešte uvidíme
 
 ### Poznámky pod čiarou
 Klasická markdownová syntax:
@@ -52,4 +52,4 @@ A následne sa na ňu môžeš odkázať v ďalšom texte.
 Odporúčame používať prefix `eq:` pre rovnice, `fig:` pre obrázky a `table:` pre tabuľky.
 
 ### Grafy
-Vzorákovači experimentálok snáď ocenia možnosť pridávať grafy priamo v Gnuplote. Vytvorený súbor sa musí končiť `.gp`. Spracované dáta odporúčame uložiť vo vedľajšom súbore s koncovkou `.dat`.
+Vzorákovači experimentálok snáď ocenia možnosť pridávať grafy priamo v Gnuplote. Vytvorený súbor musí mať koncovku `.gp`. Spracované dáta, ak nejaké sú, musia byť uložené vo vedľajšom súbore s koncovkou `.dat`.
