@@ -1,7 +1,12 @@
+
+
+
 ## Matematika
 Markdown necháva matematiku pochrúmať LaTeXu, resp. MathJAXu pre HTML výstup.
 
-Zlomky sú $\frac{čitateľ}{menovateľ}$. Ak 
+### Zlomky
+
+Zlomky sú `$\frac{čitateľ}{menovateľ}$`. Ak 
 
 ### Dobré rady
 Rovnica je súčasťou vety. Preto by mala správne končiť bodkou alebo čiarkou. Pre inline vety ju napíš za posledný znak `$`:
