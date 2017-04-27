@@ -25,12 +25,17 @@ Pre `PNG`, `JPG`
 - *musí* byť protected, teda neexistencia súboru ho nesmie zhodiť
 - možno custom filter, uvidíme
 
+### Poznámky pod čiarou
+Klasická markdownová syntax:
+
+    Takto sa napíše poznámka pod čiarou.^[Naozaj je tu!]
+
 ### Odkazy na URL
 Klasická markdownová syntax:
 
     [odkaz](http://odkaz.com/)
 
-alebo ak sa má zobraziť skutočná URL:
+alebo ak sa má priamo zobraziť skutočná URL:
     
     <http://www.odkaz.com/>
 
