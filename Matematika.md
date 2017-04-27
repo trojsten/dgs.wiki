@@ -1,14 +1,15 @@
 Markdown necháva matematiku pochrúmať LaTeXu, resp. MathJAXu pre HTML výstup.
 
-Tento návod sa ti bude pravdepodobne hodiť aj neskôr pri písaní akejkoľvek práce v LaTeXu.
+Tento návod sa ti bude pravdepodobne hodiť aj neskôr pri písaní akejkoľvek práce v LaTeXu alebo Markdowne.
 
 # Všeobecné zásady písania
-Dávaj si pozor na zátvorky, ich počet a orientáciu.
-
+- dávaj si pozor na zátvorky, ich počet a orientáciu.
+- medzery sa v matematike ignorujú, používaj ich na sprehľadnenie rovníc
+- ak nevieš, ako nejaký symbol napísať, [toto](http://detexify.kirelabs.org/classify.html) ti môže pomôcť.
 
 ## Zlomky
 
-Zlomky sú `$\frac{čitateľ}{menovateľ}$`. Ak 
+Na zlomky sa používa makro `$\frac{čitateľ}{menovateľ}$`. A
 
 
 ## Zátvorky
@@ -21,11 +22,11 @@ Rovnako sa píše absolútna hodnota
     $\left|x^2 - 1\right|$
 
 ### Dobré rady
-Rovnica je súčasťou vety. Preto by mala správne končiť bodkou alebo čiarkou. Pre inline vety ju napíš za posledný znak `$`:
+Rovnica je súčasťou vety. Preto by mala správne končiť bodkou alebo čiarkou. V inline matematike ju napíš za posledný znak `$`:
 
     ...využijeme prvý Newtonov zákon, $F = ma$.
 
-Vo full-size matematike musí interpunkcia kvôli správnemu vysádzaniu vliezť do rovnice. Musí však byť označená ako text:
+Vo full-size matematike musí interpunkcia kvôli správnemu vysádzaniu vliezť dovnútra prostredia. Musí však byť označená ako text:
 
     $$S = \frac{2 \pi}{r^2}\text{.}$$
 
