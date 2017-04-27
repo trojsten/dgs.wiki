@@ -66,4 +66,13 @@ alebo ak sa má zobraziť skutočná URL:
     <http://www.odkaz.com/>
 
 ### Cross-referencie
-Rozšírenie pandoc-crossref alebo pandoc-eqnos: label {#eq:rovnica} a ref {@eq:rovnica}
+Používame rozšírenie `pandoc-crossref` alebo `pandoc-eqnos`, ešte sa rozhodnem (ale asi crossref)
+Ak chceš vytvoriť na rovnici label, vyzerá to takto:
+
+    $$E = mc^2$$ {#eq:emc2}
+
+A následne sa na ňu môže odkázať v ďalšom texte.
+
+    Ako sme videli v rovnici {@eq:mc2}, ...
+
+Odporúčame používať prefix `eq:` pre rovnice, `fig:` pre obrázky a `table:` pre tabuľky.
