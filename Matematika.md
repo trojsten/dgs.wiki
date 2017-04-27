@@ -3,9 +3,9 @@ Markdown necháva matematiku pochrúmať LaTeXu, resp. MathJAXu pre HTML výstup
 Tento návod sa ti bude pravdepodobne hodiť aj neskôr pri písaní akejkoľvek práce v LaTeXu alebo Markdowne.
 
 # Všeobecné zásady písania
-- dávaj si pozor na zátvorky, ich počet a orientáciu.
+- dávaj si pozor na zátvorky, ich počet a orientáciu
 - medzery sa v matematike ignorujú, používaj ich na sprehľadnenie rovníc
-- ak nevieš, ako nejaký symbol napísať, [toto](http://detexify.kirelabs.org/classify.html) ti môže pomôcť.
+- ak nevieš, ako napísať nejaký symbol, [toto](http://detexify.kirelabs.org/classify.html) ti môže pomôcť
 
 ## Zlomky
 
@@ -21,6 +21,7 @@ Rovnako sa píše absolútna hodnota
     $\left|x^2 - 1\right|$
 
 ## Dobré rady
+
 ### Kontrola pravopisu
 Ak si nie si úplne isté, že vieš písať ako Sibyla Mislovičová na steroidoch, je dobré po sebe prehnať text nejakým nástrojom, ktorý vie odchytiť aspoň základné pravopisné chyby. Tvoj text skoro určite prejde ďalšou korektúrou, ale zaťažovať korektora triviálnymi pravopisnými chybami veru neradno.
 
