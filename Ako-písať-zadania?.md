@@ -8,9 +8,16 @@ Na všetky fyzikálne jednotky používame package `siunitx`. Všetky fyzikálne
 
 ### Obrázky
 DeGeŠ podporuje vkladanie obrázkov, vždy po jednom a vycentrované. Viacero obrázkov vedľa seba musíš zlúčiť do jedného.
-Podporované formáty sú 
+Podporované formáty sú
 
-Fotografie **musia** byť uložené vo formáte ˙JPG` a zmenšené na rozumnú veľkosť (väčší rozmer rádovo 1000 pixelov).
+- `JPG`
+- `PNG`
+- `SVG` 
+- `PDF` 
+
+Fotografie **musia** byť uložené vo formáte ˙JPG` a zmenšené na rozumnú veľkosť (väčší rozmer rádovo 1000 pixelov). Ostatné obrázky by mali byť kreslené vektorovo a uložené ako plain `SVG`, DeGeŠ si ich automaticky skovertuje do `PDF` pre PDF výstup a do `PNG` pre web.
+
+#### Vloženie obrázka
 
 Momentálne používame mierne nešťastnú custom syntax:
 
