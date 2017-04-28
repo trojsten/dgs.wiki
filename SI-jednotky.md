@@ -4,7 +4,13 @@ Na všetky fyzikálne jednotky používame package `siunitx`. Všetky fyzikálne
 Siunitx je napísaný veľmi dobre a má obrovské množstvo vychytávok. Na úvod potrebuješ poznať
 
 ## Plná forma
-`\SI{koľko}{čoho}`, napríklad `$\SI{6.67e-11}{\cubic\metre\per\kilo\gram\per\second\squared}$`. Pozná aj symbol `\pm` (±), teda dá sa vložiť odchýlka ako `\SI{2.45 \pm 0.52}{\metre}`.
+`\SI{koľko}{čoho}`, napríklad
+
+    $\SI{6.67e-11}{\cubic\metre\per\kilo\gram\per\second\squared}$
+
+Pozná aj symbol `\pm` (±), teda dá sa vložiť odchýlka ako
+
+    \SI{2.45 \pm 0.52}{\metre}`
 
 ## Iba jednotky
 `\si{jednotka}` pre prípad, keď nepotrebuješ hodnotu, ale stačí ti jednotka.
