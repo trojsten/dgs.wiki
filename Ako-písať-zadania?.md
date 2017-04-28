@@ -1,7 +1,7 @@
 ### SI jednotky
 Na všetky fyzikálne jednotky používame package `siunitx`. Všetky fyzikálne znaky musia byť kvôli MathJAXu vždy vnútri matematiky `$...$`. Siunitx pozná príkazy
 
-- `\SI{koľko}{čoho}`, napríklad `$\SI{2.99792e8}{\metre\per\second}$`. Pozná aj makro `$\pm$` (±), teda dá sa vložiť odchýlka -- napríklad $\SI{2.4 \pm 0.2}{\metre}$.
+- `\SI{koľko}{čoho}`, napríklad `$\SI{2.99792e8}{\metre\per\second}$`. Pozná aj makro `$\pm$` (±), teda dá sa vložiť odchýlka -- napríklad `$\SI{2.4 \pm 0.2}{\metre}$`.
 - `\si{jednotka}` pre prípad, keď nepotrebujeme hodnotu, ale stačí nám jednotka
 - `\num{číslo}` vie formátovať čísla, napríklad $\num{3.64e16}$ vyrenderuje pekne 3,64 . 10^16
 - `\ang{1;24;30}` pre uhly (desatinné číslo, alebo minúty a sekundy)
@@ -23,7 +23,7 @@ Momentálne používame mierne nešťastnú custom syntax:
 
     @P{názov bez prípony}{prípona pre PDF}{prípona pre web}{výška obrázka}{popis}{label}
 
-`PNG` a `JPG` môžeš vložiť priamo, `SVG` súbor ale potrebuje prípony `PDF` pre PDF a `PNG` pre web.
+`PNG` a `JPG` môžeš vložiť priamo, `SVG` súbor ale potrebuje prípony `PDF` pre PDF a `PNG` pre web. DeGeŠ sa o konverziu postará automaticky.
 
 #### Do budúcnosti
 
