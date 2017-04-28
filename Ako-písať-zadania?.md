@@ -15,7 +15,7 @@ Podporované formáty sú
 - `SVG` 
 - `PDF` 
 
-Fotografie **musia** byť uložené vo formáte ˙JPG` a zmenšené na rozumnú veľkosť (väčší rozmer rádovo 1000 pixelov). Ostatné obrázky by mali byť kreslené vektorovo a uložené ako plain `SVG`, DeGeŠ si ich automaticky skovertuje do `PDF` pre PDF výstup a do `PNG` pre web.
+Fotografie **musia** byť uložené vo formáte `JPG` a zmenšené na rozumnú veľkosť (väčší rozmer rádovo 1000 pixelov). Ostatné obrázky by mali byť kreslené vektorovo a uložené ako plain `SVG`, DeGeŠ si ich automaticky skovertuje do `PDF` pre PDF výstup a do `PNG` pre web.
 
 #### Vloženie obrázka
 
