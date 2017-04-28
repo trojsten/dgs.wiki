@@ -15,7 +15,7 @@ Podporované formáty sú
 - `SVG` 
 - `PDF` 
 
-Fotografie **musia** byť uložené vo formáte `JPG` a zmenšené na rozumnú veľkosť (väčší rozmer rádovo 1000 pixelov). Ostatné obrázky by mali byť kreslené vektorovo a uložené ako plain `SVG`, DeGeŠ si ich automaticky skovertuje do `PDF` pre PDF výstup a do `PNG` pre web.
+Fotografie **musia** byť uložené vo formáte `JPG` a zmenšené na rozumnú veľkosť (väčší rozmer rádovo 1000 pixelov). Ostatné obrázky by mali byť kreslené vektorovo a uložené ako plain `SVG`.
 
 #### Vloženie obrázka
 
@@ -23,7 +23,9 @@ Momentálne používame mierne nešťastnú custom syntax:
 
     @P{názov bez prípony}{prípona pre PDF}{prípona pre web}{výška obrázka}{popis}{label}
 
-Pre `PNG`, `JPG`
+`PNG` a `JPG` môžeš vložiť priamo, `SVG` súbor ale potrebuje prípony `PDF` pre PDF a `PNG` pre web.
+
+#### Do budúcnosti
 
 Časom by z toho chcelo byť niečo štandardné. Problémy však sú s viacerými vecami, kvôli ktorým to asi nepôjde:
 
