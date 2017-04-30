@@ -1,22 +1,22 @@
 Na všetky fyzikálne jednotky používame package `siunitx`. Všetky fyzikálne znaky musia byť kvôli MathJAXu vždy vnútri matematiky `$...$`.
 
 # Príkazy
-Siunitx je napísaný veľmi dobre a má obrovské množstvo vychytávok. Na úvod potrebuješ poznať
+Siunitx je napísaný veľmi dobre a má obrovské množstvo vychytávok. Na úvod potrebuješ poznať aspoň toto:
 
 ## Plná forma
-`\SI{koľko}{čoho}`, napríklad
+Jednotka s číslom sa napíše ako `\SI{koľko}{čoho}`. Veľké exponenty sa dajú napísať cez `e` notáciu. Napríklad
 
-    $\SI{6.67e-11}{\cubic\metre\per\kilo\gram\per\second\squared}$
+    $G = \SI{6.674e-11}{\cubic\metre\per\kilo\gram\per\second\squared}$
 
-Pozná aj symbol `\pm` (±), teda dá sa vložiť odchýlka ako
+siunitx pozná aj symbol `\pm` (±), teda dá sa vložiť odchýlka ako
 
-    \SI{2.45 \pm 0.52}{\metre}
+    d = \SI{2.45 \pm 0.52}{\metre}
 
 ## Iba jednotky
-`\si{jednotka}` sa používa v prípade, keď nepotrebuješ hodnotu, ale stačí ti jednotka.
+Krátka forma `\si{jednotka}` sa používa v prípade, keď nepotrebuješ hodnotu, ale stačí ti jednotka.
 
 ## Iba číslo
-Ak nepotrebuješ ani jednotku, stále sa ti môžeš hodiť formátovať číslo. Makro `\num{číslo}` vie formátovať čísla, napríklad `$\num{3.64e16}$` vyrenderuje pekné `3,64 . 10^16`
+Ak nepotrebuješ jednotku, stále sa ti môžeš hodiť formátovať číslo. Makro `\num{číslo}` vie formátovať čísla, napríklad `$\num{3.64e16}$` vyrenderuje pekné `3,64 . 10^16`
 
 ## Uhly
 `\ang{uhol}` pre uhly (desatinné číslo, alebo minúty a sekundy): `$\ang{1;24;17}$` vyrenderuje pekné `1° 24’ 17”`
@@ -33,7 +33,7 @@ spraví `m/s`, zatiaľ čo
 
     $\si[per-mode = reciprocal]{\metre\per\second}$
 
-skončí ako `ms^{-1}`. Default je momentálne `reciprocal`, s výnimkou UFO.
+skončí ako `ms^{-1}`. Default v DeGeŠovi `reciprocal`, s výnimkou UFO, kde je to `symbol`.
 
 ## Definície vlastných jednotiek
 V `siunitx` môžeme definovať aj vlastné jednotky:
