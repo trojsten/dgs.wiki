@@ -19,7 +19,7 @@ Krátka forma `\si{jednotka}` sa používa v prípade, keď nepotrebuješ hodnot
 Ak nepotrebuješ jednotku, stále sa ti môžeš hodiť formátovať číslo. Makro `\num{číslo}` vie formátovať čísla, napríklad `$\num{3.64e16}$` vyrenderuje pekné `3,64 . 10^16`
 
 ## Uhly
-`\ang{uhol}` pre uhly (desatinné číslo, alebo minúty a sekundy): `$\ang{1;24;17}$` vyrenderuje pekné `1° 24’ 17”`
+Na písanie uhlov existuje makro `\ang{uhol}`. Berie buď desatinné číslo, alebo stupne, minúty a sekundy, oddelené bodkočiarkou (bez medzery): `$\ang{1;24;17}$` vyrenderuje pekné `1° 24’ 17”`
 
 # Špeciality
 Občas sa hodí poznať ďalšie veci, napríklad:
