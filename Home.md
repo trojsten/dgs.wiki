@@ -57,8 +57,12 @@ Náboj má targety
 - answers
 
 ### Metadáta
+Tu by niekde malo byť určené poradie úloh (spraviť z tohoto osobitný článok)
 
+# Spustenie
+DeGeŠ by sa mal spúšťať výhradne prostredníctvom svojho Makefile.
 
+## Makefile
+Pre každý target by mala existovať dvojica targetov aj v rámci Makefile, ktoré popíšu dependencie a spustia Pandoc, prípadne Pandoc+XeLaTeX.
 
-
-
+DeGeŠ vie automaticky konvertovať `SVG` na `PDF`, `PNG` a `JPG` by chceli byť pass-through.
