@@ -1,0 +1,1 @@
+Metadáta jednotlivých sérií sú uložené v repozitároch seminárov.
