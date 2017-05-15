@@ -17,6 +17,9 @@ Semestre sú v každom ročníku práve dva, označené `1` a `2`.
 ### `meta.yaml`
 Zatiaľ neobsahuje nič.
 
+### `camp.yaml`
+Obsahuje metadáta o sústredení, pozri [[pozvánku]].
+
 ## Round
 Rôzne semináre majú rôzny počet kôl, vždy sú číslované číslami od `1`.
 
