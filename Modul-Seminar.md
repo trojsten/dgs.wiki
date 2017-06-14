@@ -20,6 +20,9 @@ Zatiaľ neobsahuje nič.
 ### `camp.yaml`
 Obsahuje metadáta o sústredení, pozri [[pozvánku]].
 
+### `children.yaml`
+Zoznam pozvaných účastníkov. Bude sa generovať automaticky on-demand zo stránky.
+
 ## Round
 Rôzne semináre majú rôzny počet kôl, vždy sú číslované číslami od `1`.
 
