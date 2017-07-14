@@ -1,3 +1,5 @@
+dgs (Document Generation System, čítaj: DeGeŠ) je systém na generovanie zadaní, vzorových riešení a súvisiacich dokumentov. Úlohou DeGeŠa je zo surových textov a zdrojových kódov vytvoriť dokumenty vo formáte PDF, resp. HTML, ktoré sú zverejniteľné na stránke, prípadne vhodné na tlač.
+
 # Štruktúra
 
 Markdown -> `XeLaTeX` -> `XeLaTeX Jinja2 template` -> PDF
