@@ -1,4 +1,4 @@
-dgs (Document Generation System, čítaj: DeGeŠ) je systém na generovanie zadaní, vzorových riešení a súvisiacich dokumentov. Úlohou DeGeŠa je zo surových textov a zdrojových kódov vytvoriť dokumenty vo formáte PDF, resp. HTML, ktoré sú zverejniteľné na stránke, prípadne vhodné na tlač.
+**dgs** (Document Generation System, čítaj: DeGeŠ) je systém na generovanie zadaní, vzorových riešení a súvisiacich dokumentov. Úlohou DeGeŠa je zo surových textov a zdrojových kódov vytvoriť dokumenty vo formáte PDF, resp. HTML, ktoré sú zverejniteľné na stránke, prípadne vhodné na tlač.
 
 # Štruktúra
 
@@ -25,10 +25,10 @@ Rôzne dokumenty sa buildujú podľa rozličných templatov. Zatiaľ by sme mali
 ### `core`
 Tu sa nachádza jadro DeGeŠa.
 
-- `dgs.sty` obsahuje required packages a všeobecné defaultné nastavenia (napríklad `siunitx`).
-- `dgs-hacks.sty` je súbor s dočasnými alebo trvalými hackmi, ktoré opravujú nedostatky LaTeXu. Nepredpokladá sa, že by mohol časom zmiznúť.
-- `dgs-fonts.sty` includuje fonty (z `fonts/`)
-- `dgs-custom.sty` obsahuje pár nastavení (asi sa to zlúči)
+- `core.tex` obsahuje required packages a všeobecné defaultné nastavenia (napríklad `siunitx`).
+- `hacks.tex` je súbor s dočasnými alebo trvalými hackmi, ktoré opravujú nedostatky LaTeXu. Nepredpokladá sa, že by mohol časom zmiznúť.
+- `fonts.tex` includuje fonty (z `fonts/`)
+- `format.tex` obsahuje pár defaultných nastavení (asi sa to časom zlúči s `core.tex`)
 
 ### `source`
 Toto je ideálne symlink obsahujúci jednotlivé repozitáre so zadaniami. Chceme prejsť na GitLab.
