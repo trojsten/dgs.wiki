@@ -17,11 +17,11 @@ Momentálne používame mierne nešťastnú custom syntax:
 
     @P{názov bez prípony}{prípona pre PDF}{prípona pre web}{výška obrázka}{popis}{label}
 
-`PNG` a `JPG` môžeš vložiť priamo, `SVG` súbor ale potrebuje prípony `PDF` pre PDF a `PNG` pre web. DeGeŠ sa o konverziu postará automaticky. Ak teda chceš vložiť obrázok, malo by to vyzerať nejako takto:
+`PNG` a `JPG` môžeš vložiť priamo, `SVG` súbor ale potrebuje prípony `PDF` pre PDF a `PNG` pre web. DeGeŠ sa o konverziu postará automaticky. Názov obrázku zvoľ krátky, ale dostatočne popisný (`obr1.svg` **nie je** dostatočne popisné). Ak teda chceš vložiť obrázok, malo by to vyzerať nejako takto:
 
     @P{galaxia}{pdf}{png}{50mm}{Galaxia M31 v Androméde}{fig:andromeda}
 
-Výšku nastav okolo `50mm`, HTR si ju časom prispôsobí tak, aby sa dokument pekne vysádzal. Popis môže byť pokojne aj dlhý -- v takom prípade ale tento riadok **nezalamuj**. Ak sa chceš na obrázok neskôr odkázať, napíš `[@fig:andromeda]`.
+Výšku nastav okolo `50mm`, HTR si ju časom prispôsobí tak, aby sa dokument pekne vysádzal. Popis môže byť pokojne aj dlhý -- v takom prípade ale tento riadok **nezalamuj**. Ak sa chceš na obrázok neskôr odkázať, napíš `[@fig:andromeda]`. Prefix `fig` je dôležitý, aby `pandoc` vedel, že ide o obrázok.
 
 #### Do budúcnosti
 
