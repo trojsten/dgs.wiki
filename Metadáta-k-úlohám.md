@@ -35,3 +35,5 @@ alebo
 ### `pointsDescription`
 Body za popis. Vo FKS a KMS teda celkový počet bodov.
 
+### `pointsCode`
+Body za kód. Používa sa iba v KSP, ostatné semináre to ignorujú.
