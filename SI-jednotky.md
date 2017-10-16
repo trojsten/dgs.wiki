@@ -35,14 +35,10 @@ spraví `m/s`, zatiaľ čo
 
 skončí ako `ms^{-1}`. Default v DeGeŠovi `reciprocal`, s výnimkou UFO, kde je to `symbol`.
 
-## Definície vlastných jednotiek
-V `siunitx` môžeme definovať aj vlastné jednotky:
+## Nečíslo v SI jednotke
+Občas sa môže hodiť vložiť do SI jednotky aj iný symbol, napríklad zlomok. V takom prípade treba vypnúť parsovanie čísel:
 
-    \DeclareSIUnit\lightyear{ly}
-
-Ale pozor, MathJAX, a teda ani DeGeŠ toto **nepodporuje**.
-
-## 
+    $\si[parse-numbers = false]{\frac{1}{3}}{\centi\metre}$
 
 # Oficiálna dokumentácia na CTAN
 Ak si s niečím napriek všetkému nevieš dať rady, možno ti pomôže oficiálna [dokumentácia](http://mirrors.ctan.org/macros/latex/contrib/siunitx/siunitx.pdf).
