@@ -1,1 +1,1 @@
-Welcome to the dgs wiki!
+Zatiaľ si pozri [[Ako písať zadania?]].
