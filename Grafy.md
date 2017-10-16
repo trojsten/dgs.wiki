@@ -1,0 +1,1 @@
+Vzorákovači experimentálok snáď ocenia možnosť pridávať grafy priamo v Gnuplote. Vytvorený súbor musí mať koncovku `.gp`. Spracované dáta, ak nejaké sú, musia byť uložené vo vedľajšom súbore s koncovkou `.dat`. Na jeho názve DeGeŠovi nezáleží, keďže sa naň odkazujete vy v súbore `.gp`.
