@@ -26,7 +26,7 @@ Rôzne dokumenty sa buildujú podľa rozličných templatov. Zatiaľ by sme mali
 Tu sa nachádza jadro DeGeŠa.
 
 - `core.tex` obsahuje required packages a všeobecné defaultné nastavenia (napríklad `siunitx`).
-- `hacks.tex` je súbor s dočasnými alebo trvalými hackmi, ktoré opravujú nedostatky LaTeXu. Nepredpokladá sa, že by mohol časom zmiznúť.
+- `hacks.tex` je súbor s dočasnými alebo trvalými hackmi, ktoré opravujú nedostatky LaTeXu. Nepredpokladá sa, že by mohol časom zmiznúť. Ale môžeme dúfať.
 - `fonts.tex` includuje fonty (z `fonts/`)
 - `format.tex` obsahuje pár defaultných nastavení (asi sa to časom zlúči s `core.tex`)
 
