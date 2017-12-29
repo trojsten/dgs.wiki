@@ -6,7 +6,7 @@ Podporované formáty sú
 - `SVG` 
 - `PDF` 
 
-Fotografie **musia** byť uložené vo formáte `JPG` a zmenšené na rozumnú veľkosť (väčší rozmer rádovo 1000 pixelov). Ostatné obrázky by mali byť kreslené vektorovo a uložené ako plain `SVG`.
+Fotografie **musia** byť uložené vo formáte `JPG` a zmenšené na rozumnú veľkosť (väčší rozmer približne 1000 pixelov). Ostatné obrázky by mali byť kreslené vektorovo a uložené ako `plain SVG`.
 
 ## Vloženie obrázka
 
