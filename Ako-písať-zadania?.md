@@ -26,9 +26,9 @@ Používame rozšírenie `pandoc-crossref`. Ak chceš vytvoriť na rovnici label
 
 A následne sa na ňu môžeš odkázať v ďalšom texte.
 
-    Ako sme videli v rovnici {@eq:mc2}, ...
+    Ako sme videli v rovnici {-@eq:mc2}, ...
 
-Kvôli správnemu zobrazeniu treba používať prefix `eq:` pre rovnice, `fig:` pre obrázky a `tbl:` pre tabuľky.
+Kvôli správnemu zobrazeniu treba používať prefix `eq:` pre rovnice, `fig:` pre obrázky a `tbl:` pre tabuľky. `-` na začiatku znamená, že do textu nebude pridané slovo "Rovnica", resp. jeho ekvivalent.
 
 ### Špeciálne požiadavky
 Ak niečo nevieš spraviť, neváhaj napísať na Slack alebo niekomu, kto sa môže vo veci vyznať. Rovnako platí, že ak máš pocit, že by DeGeŠ mal vedieť niečo navyše, neboj sa ozvať.
