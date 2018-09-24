@@ -4,7 +4,7 @@ Podporované formáty sú:
 - `SVG` je vhodné na všetky náčrty, schémy, ilustrácie. Ideálne by bolo, aby ho kreslil oficiálny obrázkovač podľa tvojej špecifikácie. Treba ho uložiť ako `plain SVG`.
 - `JPG` používaj najmä na **fotografie**. Mali by byť zmenšené na rozumnú veľkosť (väčší rozmer približne 1000 pixelov) a veľkosť ideálne do 1 MB.
 - `PNG` je vhodné na screenshoty, grafické výstupy iných programov a podobne.
-- `PDF` môžeš použiť, ak sa inak nedá. Teda najmä v prípade, že obrázok odniekiaľ preberáš. Autorksé obrázky by mali byť v SVG.
+- `PDF` môžeš použiť, ak sa inak nedá. Teda najmä v prípade, že obrázok odniekiaľ preberáš. Autorské obrázky by mali byť v SVG.
 
 ## Vloženie obrázka
 
