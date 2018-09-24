@@ -1,12 +1,10 @@
 DeGeŠ podporuje vkladanie obrázkov, vždy po jednom a vycentrované. Viacero obrázkov vedľa seba musíš zlúčiť do jedného.
-Podporované formáty sú
+Podporované formáty sú:
 
-- `JPG`
-- `PNG`
-- `SVG` 
-- `PDF` 
-
-Fotografie **musia** byť uložené vo formáte `JPG` a zmenšené na rozumnú veľkosť (väčší rozmer približne 1000 pixelov). Ostatné obrázky by mali byť kreslené vektorovo a uložené ako `plain SVG`.
+- `SVG` je vhodné na všetky náčrty, schémy, ilustrácie. Ideálne by bolo, aby ho kreslil oficiálny obrázkovač podľa tvojej špecifikácie. Treba ho uložiť ako `plain SVG`.
+- `JPG` používaj najmä na **fotografie**. Mali by byť zmenšené na rozumnú veľkosť (väčší rozmer približne 1000 pixelov) a veľkosť ideálne do 1 MB.
+- `PNG` je vhodné na screenshoty, grafické výstupy iných programov a podobne.
+- `PDF` môžeš použiť, ak sa inak nedá. Teda najmä v prípade, že obrázok odniekiaľ preberáš. Autorksé obrázky by mali byť v SVG.
 
 ## Vloženie obrázka
 
@@ -14,11 +12,13 @@ Momentálne používame mierne nešťastnú custom syntax:
 
     @P{názov bez prípony}{prípona pre PDF}{prípona pre web}{výška obrázka}{popis}{label}
 
-`PNG` a `JPG` môžeš vložiť priamo, `SVG` súbor ale potrebuje prípony `pdf` pre PDF a `png` pre web. DeGeŠ sa o konverziu postará automaticky. Názov obrázku zvoľ krátky, ale dostatočne popisný (`obr1.svg` **nie je** dostatočne popisné). Ak teda chceš vložiť obrázok, malo by to vyzerať nejako takto:
+`PNG` a `JPG` môžeš vložiť priamo, `SVG` súbor ale potrebuje prípony `pdf` pre PDF a `png` pre web. DeGeŠ sa o konverziu postará automaticky. Názov obrázka zvoľ krátky, ale dostatočne popisný (`obr1.svg` **nie je** dostatočne popisné). Ak teda chceš vložiť obrázok, malo by to vyzerať nejako takto:
 
     @P{galaxia}{jpg}{jpg}{50mm}{Fotografia galaxie M31 v Androméde}{fig:andromeda}
 
     @P{obvod}{pdf}{png}{50mm}{Schéma zapojenia obvodu}{fig:obvod}
+
+    @P{graf}{png}{png}{50mm}{Grafické znázornenie funkcie v programe Mathematica}{fig:graf}
 
 Výšku nastav okolo `50mm`, HTR si ju časom prispôsobí tak, aby sa dokument pekne vysádzal. Popis môže byť pokojne aj dlhý -- v takom prípade ale tento riadok **nezalamuj**. Ak sa chceš na obrázok neskôr odkázať, napíš `[@fig:andromeda]`. Prefix `fig` je dôležitý, aby `pandoc` vedel, že ide o obrázok.
 
