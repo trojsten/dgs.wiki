@@ -20,7 +20,7 @@ Momentálne používame mierne nešťastnú custom syntax:
 
     @P{graf}{png}{png}{50mm}{Grafické znázornenie funkcie v programe Mathematica}{fig:graf}
 
-Výšku nastav okolo `50mm`, HTR si ju časom prispôsobí tak, aby sa dokument pekne vysádzal. Popis môže byť pokojne aj dlhý -- v takom prípade ale tento riadok **nezalamuj**. Ak sa chceš na obrázok neskôr odkázať, napíš `[@fig:andromeda]`. Prefix `fig` je dôležitý, aby `pandoc` vedel, že ide o obrázok.
+Výšku nastav okolo `50mm`, HTR si ju časom prispôsobí tak, aby sa dokument pekne vysádzal. Popis môže byť pokojne aj dlhý -- v takom prípade ale tento riadok **nezalamuj**. Ak sa chceš na obrázok neskôr odkázať, napíš `[-@fig:andromeda]`. Prefix `fig` je dôležitý, aby `pandoc` vedel, že ide o obrázok, `-` zase znamená, že pred to nechceme pripchať slovo "Obrázok".
 
 ## Do budúcnosti
 
