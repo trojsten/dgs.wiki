@@ -17,7 +17,9 @@ alebo ak sa má priamo zobraziť skutočná URL:
 ## Cross-referencie
 Používame rozšírenie `pandoc-crossref`. Ak chceš vytvoriť na rovnici label, vyzerá to takto:
 
-    $$E = mc^2$$ {#eq:emc2}
+    $$
+        E = mc^2
+    $$ {#eq:emc2}
 
 A následne sa na ňu môžeš odkázať v ďalšom texte.
 
