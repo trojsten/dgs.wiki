@@ -1,4 +1,4 @@
-DeGeŠ používa na zadania Markdown, konkrétne Github-flavoured Markdown (GFM)^[aspoň dúfam]. Na úvodné zoznámenie by mal dobre poslúžiť ľubovoľný návod pre Markdown.
+DeGeŠ používa na zadania Markdown, konkrétne Github-flavoured Markdown (GFM). Na úvodné zoznámenie by mal dobre poslúžiť ľubovoľný návod pre Markdown.
 
 ## Poznámky pod čiarou
 Klasická markdownová syntax:
@@ -23,6 +23,6 @@ Používame rozšírenie `pandoc-crossref`. Ak chceš vytvoriť na rovnici label
 
 A následne sa na ňu môžeš odkázať v ďalšom texte.
 
-    Ako sme videli v rovnici {-@eq:emc2}, ...
+    Ako sme videli v rovnici [-@eq:emc2], ...
 
 Kvôli správnemu zobrazeniu treba používať prefix `eq:` pre rovnice, `fig:` pre obrázky a `tbl:` pre tabuľky. `-` na začiatku znamená, že do textu nebude pridané slovo "Rovnica", resp. jeho ekvivalent. Kvôli slovenskému skloňovaniu odporúčame používať to takto a typ referencie napísať ručne a správne vyskloňovaný.
