@@ -22,9 +22,10 @@ $$
     E = mc^2.
 $$
 ```
-or
+
+  - The sentence may be continued after a math block. In this case, do not split the paragraph.
 ```
-...we arrive at the final result
+...and we arrive at the final result
 $$
     a^2 + b^2 = c^2
 $$
@@ -35,10 +36,14 @@ and this proves Pythagoras was actually right.
   - raw text wherever applicable
   - picture captions:
     
-    `@NP{picture.pdf}{40mm}{Freddy's supersonic car}{fig:freddycar}`
-  should become
-    `@NP{picture.pdf}{40mm}{Freddieho nadzvukové auto}{fig:freddycar}`
-  - answers
+```
+@NP{picture.pdf}{40mm}{Freddy's supersonic car}{fig:freddycar}
+```
+
+should become
+```
+     @NP{picture.pdf}{40mm}{Freddieho nadzvukové auto}{fig:freddycar}
+```
   
 
 ### Please do not translate
