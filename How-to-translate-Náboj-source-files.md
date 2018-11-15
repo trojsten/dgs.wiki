@@ -1,8 +1,15 @@
 ## General guidelines
 
-Feel free to alter the story of the problems
+  - Feel free to alter the story of the problems, but keep the solution consistent with your translation.
+  - Names of the characters are usually not important, if they do not make sense or are inappropriate in your language, you should change them.
+  - Line length should not exceed 120 characters, except in math or captions. This is to 
 
- - line length should not exceed 120 characters, except in math or 
+### Formatting
+  - Please keep the spacing around pictures:
+
+     
+    @NP{}{}{}{}
+     
 
 
 ### Please do translate
