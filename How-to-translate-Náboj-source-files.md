@@ -2,7 +2,8 @@
 
   - Feel free to alter the story of the problems, but keep the solution consistent with your translation.
   - Names of the characters are usually not important, if they do not make sense or are inappropriate in your language, you should change them.
-  - Line length should not exceed 120 characters, except in math or captions. This is to 
+  - Line length should not exceed 120 characters, except in math or captions. This is mostly to make changes more readily visible in Git.
+  - 
 
 ### Formatting
   - Please keep the spacing around pictures. There should be one empty line before and after the `@NP` tag:
@@ -20,6 +21,14 @@ Next, we may add...
 $$
     E = mc^2.
 $$
+```
+or
+```
+...we arrive at the final result
+$$
+    a^2 + b^2 = c^2
+$$
+and this proves Pythagoras was actually right.
 ```
 
 ### Please do translate
