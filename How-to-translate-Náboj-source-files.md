@@ -7,11 +7,11 @@
 ### Formatting
   - Please keep the spacing around pictures. There should be one empty line before and after the `@NP` tag:
 
-    ` `
+```
 
-    `@NP{}{}{}{}`
+    @NP{}{}{}{}
 
-    ` `
+```
 
 
 ### Please do translate
