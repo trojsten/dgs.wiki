@@ -42,7 +42,7 @@ and this proves Pythagoras was actually right.
 
 should become
 ```
-     @NP{picture.pdf}{40mm}{Freddieho nadzvukové auto}{fig:freddycar}
+@NP{picture.pdf}{40mm}{Freddieho nadzvukové auto}{fig:freddycar}
 ```
   
 
