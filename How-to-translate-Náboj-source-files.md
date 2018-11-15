@@ -21,6 +21,8 @@ Next, we may add...
 $$
     E = mc^2.
 $$
+
+Now we may continue to solving the problem of dark matter, ...
 ```
 
   - The sentence may be continued after a math block. In this case, do not split the paragraph.
