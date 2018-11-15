@@ -8,8 +8,9 @@ Feel free to alter the story of the problems
 ### Please do translate
   - raw text wherever applicable
   - picture captions:
+    
     `@NP{picture.pdf}{40mm}{Freddy's supersonic car}{fig:freddycar}`
-    should become
+  should become
     `@NP{picture.pdf}{40mm}{Freddieho nadzvukové auto}{fig:freddycar}`
   - answers
   
