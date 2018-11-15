@@ -5,11 +5,11 @@
   - Line length should not exceed 120 characters, except in math or captions. This is to 
 
 ### Formatting
-  - Please keep the spacing around pictures:
+  - Please keep the spacing around pictures. There should be one empty line before and after the `@NP` tag:
 
-     
-    @NP{}{}{}{}
-     
+    ` `
+    `@NP{}{}{}{}`
+    ` `
 
 
 ### Please do translate
