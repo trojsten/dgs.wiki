@@ -6,13 +6,21 @@
 
 ### Formatting
   - Please keep the spacing around pictures. There should be one empty line before and after the `@NP` tag:
+```
+...as seen in the picture:
 
+@NP{picture.pdf}{20mm}{A fancy picture}{#fig:fancy}
+
+Next, we may add...
 ```
 
-@NP{}{}{}{}
-
+  - Block math should be attached to the preceding paragraph, but not to the following one. It is considered to be a normal sentence, so it should end with a comma or a full stop.
 ```
-
+...we may conclude that
+$$
+    E = mc^2.
+$$
+```
 
 ### Please do translate
   - raw text wherever applicable
@@ -24,9 +32,10 @@
   - answers
   
 
-### Do not translate
+### Please do not translate
 
  - custom tags `@NP`, `@E` themselves
  - LaTeX commands, such as `\text`, `\left(`, `\right)`, `\mathrm`, `\begin{aligned}`, `\end{aligned}`...
  - problem directory names or any file names (`problem.md`, `meta.yaml`, picture files...)
  - cross-reference labels, such as `{#eq:angles}` or `[-@fig:wheel]`
+ - 
