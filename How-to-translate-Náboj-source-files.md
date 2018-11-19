@@ -2,7 +2,7 @@
 
   - Feel free to alter the story of the problems, but keep the solution consistent with your translation.
   - Names of the characters are usually not important, if they do not make sense or are inappropriate in your language, you should change them.
-  - Line length should not exceed 120 characters, except in math or captions. This is mostly to make changes more readily visible in Git.
+  - Line length should not exceed 120 characters, except in captions. This is mostly to make changes more readily visible in Git.
   - 
 
 ### Formatting
@@ -54,4 +54,3 @@ should become
  - LaTeX commands, such as `\text`, `\left(`, `\right)`, `\mathrm`, `\begin{aligned}`, `\end{aligned}`...
  - problem directory names or any file names (`problem.md`, `meta.yaml`, picture files...)
  - cross-reference labels, such as `{#eq:angles}` or `[-@fig:wheel]`
- - 
