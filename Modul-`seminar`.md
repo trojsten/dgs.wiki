@@ -1,4 +1,4 @@
-Táto stránka popisuje hlavný modul DeGeŠa, zvaný `seminar`.
+Táto stránka popisuje prvý modul DeGeŠa, zvaný `seminar`.
 
 # Štruktúra
 
