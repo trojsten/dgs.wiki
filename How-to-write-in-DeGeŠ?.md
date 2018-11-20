@@ -1,6 +1,6 @@
 [[Obrázky]]
 
-# Dobré rady
+# Miscellanea
 
 ## Kontrola pravopisu
 Ak si nie si úplne isté, že vieš písať ako Sibyla Mislovičová na steroidoch, je dobré po sebe prehnať text nejakým nástrojom, ktorý vie odchytiť aspoň základné pravopisné chyby. Tvoj text skoro určite prejde ďalšou korektúrou, ale zaťažovať korektora triviálnymi pravopisnými chybami veru neradno.
