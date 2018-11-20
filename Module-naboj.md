@@ -1,6 +1,6 @@
 The second module is `naboj`. As of 2018, it is a fully functional implementation capable of generating document for Physics Náboj. With small modifications, generating documents for Mathematical Náboj is possible.
 
-# Targety
+# Targets
 Module `naboj` contains two branches of possible targets:
 
 - `languages`, for documents written in one language, such as
@@ -15,6 +15,11 @@ Module `naboj` contains two branches of possible targets:
 
 ## Languages
 
+### `booklet`
+This is the main document. It consists of an introduction, a list of all problems, list of all solutions, and a list of all answers, each beginning on a new page.
+
+### `booklet-print`
+This is jut a properly folded `booklet` designed for printing. No further scaling is necessary.
 
 
 ## `venues`
