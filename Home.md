@@ -1,1 +1,3 @@
-Zatiaľ si pozri [[Ako písať zadania?]].
+Welcome to DeGeŠ wiki.
+
+Please look at [[How to write in DeGeŠ]].
