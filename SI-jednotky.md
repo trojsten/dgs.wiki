@@ -36,7 +36,14 @@ vyrenderuje pekné
     1° 24’ 17”
 
 ## Rozsah
-Ak potrebuješ vložiť rozsah, existuje príkaz `SIrange{od}{do}{jednotka}`. Defaultný oddeľovač je `&ndash;`. Teda `SIrange{10}{20}{\kilo\gram}` vyrenderuje pekné `10 – 20 kg`.
+Ak potrebuješ vložiť rozsah, existuje príkaz `SIrange{od}{do}{jednotka}`. Defaultný oddeľovač je `&ndash;`.
+Teda
+
+    SIrange{10}{20}{\kilo\gram}
+
+vyrenderuje pekné
+
+    10 – 20 kg
 
 ## Zoznam
 Nakoniec sa občas hodí použiť zoznam hodnôt s rovnakými jednotkami, `SIlist{zoznam}{jednotka}`.
