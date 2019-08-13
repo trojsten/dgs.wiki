@@ -19,11 +19,11 @@ Module `naboj` contains two branches of possible targets:
 This is the main document. It consists of an introduction, a list of all problems, list of all solutions, and a list of all answers, each beginning on a new page.
 
 ### `booklet-print`
-This is jut a properly folded `booklet` designed for printing. No further scaling is necessary.
+This is just a properly folded `booklet` designed for printing. No further scaling is necessary.
 
 
 ## `venues`
 Unlike `languages`, `venue`-class documents may be written in multiple languages, as required by the teams. Hence a global `i18n` context is needed. Most documents are derived from template `base-venues.tex`.
 
 ### `tearoff`
-The `tearoff` is a set of tearable, stapled papers with problems that are used during the competition. Each A4 contains three distinct problems for three separate teams
+The `tearoff` is a set of tearable, stapled papers with problems that are used during the competition. Each A4 contains three distinct problems for three separate teams.
