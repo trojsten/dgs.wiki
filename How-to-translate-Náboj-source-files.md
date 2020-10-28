@@ -1,9 +1,10 @@
 ## General guidelines
 
   - Feel free to alter the story of the problems, but keep the solution consistent with your translation.
+  - Some stories may include inside jokes or puns. 
   - Names of the characters are usually not important, if they do not make sense or are inappropriate in your language, you should change them.
-  - Line length should not exceed 120 characters, except in captions. This is mostly to make changes more readily visible in Git.
-  - 
+  - Line length should not exceed 80-100 characters (except in captions, which cannot be broken).
+    This is mostly to make changes more readily visible in Git.
 
 ### Formatting
   - Please keep the spacing around pictures. There should be one empty line before and after the `@NP` tag:
@@ -34,8 +35,16 @@ $$
 and this proves Pythagoras was actually right.
 ```
 
+In math, please break lines **before** operators
+```
+$$
+    S = \Int[0][2\pi]{r}{r}
+      = \pi r^2.
+$$
+```
+
 ### Please do translate
-  - raw text wherever applicable
+  - direct text, wherever applicable
   - picture captions:
     
 ```
