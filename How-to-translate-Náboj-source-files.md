@@ -6,7 +6,11 @@
   - Line length should not exceed 80-100 characters (except in captions, which cannot be broken).
     This is mostly to make changes more readily visible in Git.
 
-### Formatting
+## File properties
+Important: always save your files in `UTF-8` encoding (this causes many problems if not observed).
+Use Unix line endings (`LF`), not Windows (`CRLF`) nor Macintosh (`CR`).
+
+## Formatting
   - Please keep the spacing around pictures. There should be one empty line before and after the `@NP` tag:
 ```
 ...as seen in the picture:
