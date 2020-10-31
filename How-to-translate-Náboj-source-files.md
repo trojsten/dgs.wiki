@@ -39,7 +39,7 @@ $$
 and this proves Pythagoras was actually right.
 ```
 
-  - In math, please break lines **before** operators
+  - In math, please break lines **before** operators (only if the line would be too long otherwise)
 ```
 $$
     S = \Int[0][2\pi]{r}{r}
