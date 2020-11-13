@@ -60,7 +60,7 @@ The `siunitx` package is configured for every language.
 You should always use dots `.` as decimal separators in `\SI` and `\num` commands, they will be output correctly in the PDF files.
 In Russian, keep units as original, they will be output in Cyrillic.
 
-   \SI{2}{\kilo\gram\per\metre}
+    \SI{2}{\kilo\gram\per\metre}
 
 will be output as 2 кг/м.
 
