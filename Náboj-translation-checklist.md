@@ -58,4 +58,6 @@ correct results not being accepted in languages that used English as reference).
 
 ### Tier 4
 Organize a full-fledged test, with mock teams comprising people who had not seen the problems beforehand
-(and of course, who are not going to compete). The Slovak team organizes at least one such test before translations are provided.
+(and of course, who are not going to compete). The Slovak team organizes at least one such test before translations are provided,
+so many bugs are caught at this stage (and sometimes even problems are swapped if proved too difficult or ugly), but given
+more eyes, more bugs are shallow.
