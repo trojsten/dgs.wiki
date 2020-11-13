@@ -1,10 +1,14 @@
 DeGeŠ podporuje vkladanie obrázkov, vždy po jednom a vycentrované. Viacero obrázkov vedľa seba musíš zlúčiť do jedného.
 Podporované formáty sú:
 
-- `SVG` je vhodné na všetky náčrty, schémy, ilustrácie. Ideálne by bolo, aby ho kreslil oficiálny obrázkovač podľa tvojej špecifikácie. Treba ho uložiť ako `plain SVG`.
+- `SVG` je vhodné na všetky náčrty, schémy, ilustrácie. Ideálne by bolo, aby ho kreslil oficiálny
+    obrázkovač podľa tvojej špecifikácie. Treba ho uložiť ako `plain SVG`.
 - `JPG` používaj najmä na **fotografie**. Mali by byť zmenšené na rozumnú veľkosť (väčší rozmer približne 1000 pixelov) a veľkosť ideálne do 1 MB.
 - `PNG` je vhodné na screenshoty, grafické výstupy iných programov a podobne.
 - `PDF` môžeš použiť, ak sa inak nedá. Teda najmä v prípade, že obrázok odniekiaľ preberáš. Autorské obrázky by mali byť v SVG.
+
+Názvy súborov **nesmú** obsahovať medzery a veľmi nerád vidím podčiarniky (ak je všetko OK, funguje to, ale ak sa niekde zabudne `$`,
+vedie to k škaredým bugom, ktoré sa veľmi zle hľadajú). 
 
 ## Vloženie obrázka
 
