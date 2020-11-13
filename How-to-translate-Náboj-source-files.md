@@ -51,9 +51,18 @@ $$
 Please keep quotation marks as `"` characters (`\x22`). DeGeŠ will automatically find opening and closing quotation marks and
 replace them with appropriate symbols for the selected language.
 
+    Тинка уже 2 недели валяется на "пляже" в тропических областях.
+
+will be output as Тинка уже 2 недели валяется на «пляже» в тропических областях.
+
 ### SI units
 The `siunitx` package is configured for every language.
 You should always use dots `.` as decimal separators in `\SI` and `\num` commands, they will be output correctly in the PDF files.
+In Russian, keep units as original, they will be output in Cyrillic.
+
+   \SI{2}{\kilo\gram\per\metre}
+
+will be output as 2 кг/м.
 
 ## TL;DR
 
@@ -70,7 +79,6 @@ should become
 @NP{picture.pdf}{40mm}{Freddieho nadzvukové auto}{fig:freddycar}
 ```
   
-
 ### Please do not translate
 
  - custom tags `@NP`, `@E` themselves
