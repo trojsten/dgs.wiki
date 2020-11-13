@@ -43,7 +43,7 @@ you will need to provide translations directly to us.
 ### Tier 1
 Translate files offline. If done properly, this theoretically **should** be enough. If there is anything that is not completely
 clear to you, please consult. Things may be lost in translation sometimes though: either we might have introduced some errors into the English
-translation, or you erred independently. In any case, this is very bad for the competition.
+translation, or you erred independently. In any case, this is fatal if only found during the competition.
 
 You do not need to translate `solution.md` if your local team does not wish to produce a booklet.
 
