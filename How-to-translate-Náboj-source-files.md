@@ -47,6 +47,16 @@ $$
 $$
 ```
 
+### Quotation marks
+Please keep quotation marks as `"` characters (`\x22`). DeGeŠ will automatically find opening and closing quotation marks and
+replace them with appropriate symbols for the selected language.
+
+### SI units
+The `siunitx` package is configured for every language.
+You should always use dots `.` as decimal separators in `\SI` and `\num` commands, they will be output correctly in the PDF files.
+
+## TL;DR
+
 ### Please do translate
   - direct text, wherever applicable
   - picture captions:
