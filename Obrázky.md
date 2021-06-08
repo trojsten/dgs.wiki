@@ -1,42 +1,32 @@
-DeGeŠ podporuje vkladanie obrázkov, vždy po jednom a vycentrované. Ak majú byť obrázky vedľa seba, treba ich zlúčiť do jedného.
-Podporované formáty sú:
+DeGeŠ currently only supports single centered pictures with captions and labels. If you need to have two or more pictures side-by-side, you need to merge them manually. This seems to be enough for most purposes. Supported formats are:
 
-- `SVG` je vhodné na všetky náčrty, schémy, ilustrácie. Ideálne by bolo, aby ho kreslil oficiálny
-    obrázkovač podľa tvojej špecifikácie. Treba ho uložiť ako `plain SVG`.
-- `JPG` používaj najmä na **fotografie**. Mali by byť zmenšené na rozumnú veľkosť (väčší rozmer približne 1000 pixelov) a veľkosť ideálne do 1 MB.
-- `PNG` je vhodné na screenshoty, grafické výstupy iných programov a podobne.
-- `PDF` môžeš použiť, ak sa inak nedá. Teda najmä v prípade, že obrázok odniekiaľ preberáš. Autorské obrázky by mali byť v SVG.
+- `SVG` for schemas, illustrations and sketches. Ideally it should be provided by the official painter. Always use `plain SVG`.
+- `JPG` is primarily meant for **photographs**. Please trim them to sensible size (longer side about 1000 px, and the file should be no bigger than 1 MB).
+- `PNG` is suitable for screenshots, graphical output of other programs and so on.
+- `PDF` can be used if nothing else is available -- `SVG` is typically preferable.
+- `GP` Gnuplot plots are supported as well.
 
-Názvy súborov **nesmú** obsahovať medzery a veľmi nerád vidím podčiarniky (ak je všetko OK, funguje to, ale ak sa niekde zabudne `$`,
-vedie to k škaredým bugom, ktoré sa veľmi zle hľadajú). 
+Filenames should **not** include spaces or underscores -- it works most of the time but can give rise to some really nasty bugs in LaTeX if you forget a `$` somewhere else. Please avoid them if you can.
 
-## Vloženie obrázka
+## Including pictures
+Since 2021 DeGeŠ finally supports regular Markdown pictures
 
-Momentálne používame mierne nešťastnú custom syntax:
+    ![Caption](picture.svg){#fig:label height=40mm}
 
-    @P{názov bez prípony}{prípona pre PDF}{prípona pre web}{výška obrázka}{popis}{label}
+DeGeŠ will convert and include pictures automatically based on the input extension and target document:
 
-`PNG` a `JPG` môžeš vložiť priamo, `SVG` súbor ale potrebuje prípony `pdf` pre PDF a `png` pre web. DeGeŠ sa o konverziu postará automaticky. Názov obrázka zvoľ krátky, ale dostatočne popisný (`obr1.svg` **nie je** dostatočne popisné). Ak teda chceš vložiť obrázok, malo by to vyzerať nejako takto:
+| file type | PDF | HTML |
+|:---------:|:---:|:----:|
+| PNG       | PNG | PNG  |
+| JPG       | JPG | JPG  |
+| SVG       | PDF | PNG  |
+| PDF       | PDF | PDF  |
+| GP        | PDF | PNG  |
 
-Súbor `galaxia.jpg`:
+When first writing a solution, do not worry too much about the height, just set it to something sensible, like `50mm`. The caption can be long if needed. When referencing the picture, use `[-@fig:label]`. The prefix `fig` is important so that it is known that this is a figure, the `-` sign means that we do not want the word "picture" in the text.
 
-    @P{galaxia}{jpg}{jpg}{50mm}{Fotografia galaxie M31 v Androméde}{fig:andromeda}
+## Naming the pictures
+While the system itself can handle most picture names, it is **highly recommended** to name picture with sense and consideration.
 
-Súbor `obvod.svg`:
-
-    @P{obvod}{pdf}{png}{50mm}{Schéma zapojenia obvodu}{fig:obvod}
-
-Súbor `graf.png`:
-
-    @P{graf}{png}{png}{50mm}{Grafické znázornenie funkcie v programe Mathematica}{fig:graf}
-
-Výšku nastav okolo `50mm`, HTR si ju časom prispôsobí tak, aby sa dokument pekne vysádzal. Popis môže byť pokojne aj dlhý -- v takom prípade ale tento riadok **nezalamuj**. Ak sa chceš na obrázok neskôr odkázať, napíš `[-@fig:andromeda]`. Prefix `fig` je dôležitý, aby `pandoc` vedel, že ide o obrázok, `-` zase znamená, že pred to nechceme pripchať slovo "Obrázok".
-
-## Do budúcnosti
-
-Časom by z toho chcelo byť niečo štandardné. Problémy však sú s viacerými vecami, kvôli ktorým to asi nepôjde:
-
-- *musí* sa dať nastaviť výška pre PDF
-- *musia* byť podporované rôzne typy súborov pre rôzne targety
-- *musí* byť protected, teda neexistencia súboru ho nesmie zhodiť
-- možno to skončí ako custom filter, ešte uvidíme
+- the name should be descriptive (`pic1.svg` is **NOT** descriptive, `circular-orbit.svg` is).
+- be moderately verbose (`b.svg` is too little, `bowl.svg` is great, `bowl-spilling-over-to-the-right.svg` is too much).
