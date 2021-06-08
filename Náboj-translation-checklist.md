@@ -24,13 +24,13 @@ Optionally picture files might be present, most often in `svg` format.
 
 ## Images
 Please ensure that all problems contain appropriate images (either deduce from context, or compare with the `english` version).
-Most of the time pictures are identical across all translations, in this case there should only be symlinks to the `slovak` version
-and will be provided to you.
+Most of the time pictures are identical across all translations, in this case there only should be symlinks to the `slovak` version.
 
-You need to include the `@NP` macro so that the correct image is included in the text. Again, this **should** already
-be there in the English translation provided to you, but please make sure this is actually the case. It is unfortunate if
-this is found during the competition. The macro should not be modified, except for its caption (only in solutions, images in problems
-do not have captions, the third `{}` pair should be empty).
+You need to include the `![](){}` macro so that the correct image is included in the text.
+Again, this **should** already be there in the English translation provided to you,
+but please make sure this is actually the case. It is unfortunate if this is found during the competition.
+The macro should not be modified, except for its caption (only in solutions, images in problems
+do not have captions, the first `[]` pair should be empty).
 
 ## Constants
 There is a global `YAML` file containing all the constants needed for constant tables. This ensures different translations all use
@@ -41,9 +41,11 @@ you will need to provide translations directly to us.
 ## Translation quality assurance tiers
 
 ### Tier 1
-Translate files offline. If done properly, this theoretically **should** be enough. If there is anything that is not completely
-clear to you, please consult. Things may be lost in translation sometimes though: either we might have introduced some errors into the English
-translation, or you erred independently. In any case, this is fatal if only found during the competition.
+Translate files offline. If done properly, this theoretically **should** be enough.
+If there is anything that is not completely clear to you, please consult.
+Things may be lost in translation sometimes though: either we might have introduced
+some errors into the English translation, or you erred independently.
+In any case, this is a big problem if it is not found before the competition.
 
 You do not need to translate `solution.md` if your local team does not wish to produce a booklet.
 
@@ -52,8 +54,9 @@ Translate and recalculate the problem as stated in your language.
 Make sure that the answer to the question in the problem statement is actually written in the answer file.
 
 ### Tier 3
-Cross-check: have someone read the translated problems and try to solve them independently. This helps us catch problems with translations
-(for instance, in volume 22 we inadvertently introduced an error and swapped "radius" for "diameter" in English translation and this led to
+Cross-check: have someone read the translated problems and try to solve them independently.
+This helps us catch problems with translations (for instance, in volume 22 we inadvertently
+changed "radius" for "diameter" in English translation and this led to
 correct results not being accepted in languages that used English as reference).
 
 ### Tier 4
