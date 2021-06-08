@@ -29,4 +29,4 @@ Unlike `languages`, `venue`-class documents may be written in multiple languages
 The `tearoff` is a set of tearable, stapled papers with problems that are used during the competition. Each A4 contains three distinct problems for three separate teams.
 
 ### `envelope`
-This is a helper pdf, can be printed on closed envelopes that contain the srating set of problems.
+This is a helper pdf, can be printed on closed envelopes that contain the starting set of problems.
