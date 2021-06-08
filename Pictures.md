@@ -6,7 +6,7 @@ DeGeŠ currently only supports single centered pictures with captions and labels
 - `PDF` can be used if nothing else is available -- `SVG` is typically preferable.
 - `GP` Gnuplot plots are supported as well.
 
-Filenames should **not** include spaces or underscores -- it works most of the time but can give rise to some really nasty bugs in LaTeX if you forget a `$` somewhere else. Please avoid them if you can.
+Filenames should **not** include spaces or underscores -- it works most of the time but it can introduce some really nasty bugs in LaTeX if you forget a `$` somewhere else. Please avoid them if you can.
 
 ## Including pictures
 Since 2021 DeGeŠ finally supports regular Markdown pictures
