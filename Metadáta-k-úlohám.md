@@ -29,8 +29,9 @@ alebo
     genderSuffix: "a"
 
 alebo
-    `evaluation`:   ["Janko", "Marienka"]
-    `genderSuffix`: "i"
+
+    evaluation:   ["Janko", "Marienka"]
+    genderSuffix: "i"
 
 ### `pointsDescription`
 Body za popis. Vo FKS a KMS teda celkový počet bodov.
