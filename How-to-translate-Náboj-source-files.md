@@ -3,7 +3,7 @@
   - Feel free to alter the story of the problems, but keep the solution consistent with your translation.
   - Some stories may include inside jokes or puns. 
   - Names of the characters are usually not important, if they do not make sense or are inappropriate in your language, you should change them.
-  - Line length should not exceed 80-100 characters (except in captions, which cannot be broken).
+  - Line length should not exceed 80-100 characters, including math and captions.
     This is mostly to make changes more readily visible in Git.
 
 ## File properties
