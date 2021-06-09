@@ -15,7 +15,7 @@ Use Unix line endings (`LF`), not Windows (`CRLF`) nor Macintosh (`CR`).
 ```
 ...as seen in the picture:
 
-@NP{picture.pdf}{20mm}{A fancy picture}{#fig:fancy}
+![A fancy picture](picture.svg){fig:fancy height=40mm}
 
 Next, we may add...
 ```
@@ -71,12 +71,12 @@ will be output as 2.5 кг/м in Russian and 2,5 kg/m in Czech.
   - picture captions:
     
 ```
-@NP{picture.pdf}{40mm}{Freddy's supersonic car}{fig:freddycar}
+![Freddy's supersonic car](supercar.svg}{#fig:freddycar height=40mm}
 ```
 
 should become
 ```
-@NP{picture.pdf}{40mm}{Freddieho nadzvukové auto}{fig:freddycar}
+![Freddieho nadzvukové auto](supercar.svg}{#fig:freddycar height=40mm}
 ```
   
 ### Please do not translate
