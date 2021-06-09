@@ -60,7 +60,9 @@ The `siunitx` package is configured for every language.
 You should always use dots `.` as decimal separators in `\SI` and `\num` commands, they will be output correctly in the PDF files.
 In Russian, keep units as original, they will be output in Cyrillic.
 
-    \SI{2.5}{\kilo\gram\per\metre}
+```
+\SI{2.5}{\kilo\gram\per\metre}
+```
 
 will be output as 2.5 кг/м in Russian and 2,5 kg/m in Czech.
 
@@ -81,7 +83,7 @@ should become
   
 ### Please do not translate
 
- - custom tags `@NP`, `@E` themselves
+ - custom tags `@E` themselves
  - LaTeX commands, such as `\text`, `\left(`, `\right)`, `\mathrm`, `\begin{aligned}`, `\end{aligned}`...
  - problem directory names or any file names (`problem.md`, `meta.yaml`, picture files...)
  - cross-reference labels, such as `{#eq:angles}` or `[-@fig:wheel]`
