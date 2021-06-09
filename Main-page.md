@@ -12,7 +12,7 @@ For instance: in FKS, each volume has two semesters, each semester comprises thr
 
 - Various people can write Markdown files and create pictures. They need not care about the rest of the document.
 - Metadata can contain just about anything that is required inside the document.
-- Templates are defined globally for the entire module
+- Templates are defined globally for the entire module. Template inheritance is highly recommended.
 
 ### Context builder
 The core part of DeGeŠ is the **context builder**, which crawls all the required nodes and builds a huge nested dictionary: the document context. The context is then accessible by Jinja2 and filled into the templates where necessary. Each module can have multiple context builders and multiple templates (this is generally a 1-to-1 relationship).
