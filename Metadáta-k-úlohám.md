@@ -20,13 +20,13 @@ Meno alebo prezývka opravovateľa. Opäť ich môže byť viac.
 ### `genderSuffix`
 Toto sa napíše k opravovateľovi, za slovo "opravoval". Teda opravoval, opravovala, opravovali...
 
-    `evaluation`:   "Janko"
-    `genderSuffix`: ""
+    evaluation:   "Janko"
+    genderSuffix: ""
 
 alebo
 
-    `evaluation`:   "Marienka"
-    `genderSuffix`: "a"
+    evaluation:   "Marienka"
+    genderSuffix: "a"
 
 alebo
     `evaluation`:   ["Janko", "Marienka"]
