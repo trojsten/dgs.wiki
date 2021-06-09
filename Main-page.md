@@ -42,11 +42,22 @@ Different tasks call for different modules, structures and templates.
 ## Directories
 
 ### `core`
-Tu sa nachádza jadro DeGeŠa.
+This is the core of DeGeŠ.
+
+#### `fonts`
+DeGeŠ uses local, not system-wide fonts.
+
+#### `i18n`
+Contains language-specific redefinitions and overrides (for instance decimal point vs comma).
+
+#### `tex`
 
 - `core.tex` required packages and general settings
 - `hacks.tex` contains various temporary or permanent hacks that try to circumvent the limitations of TeX. It should be shrinking slowly but the opposite is true. But one can dream...
 - `fonts.tex` (from `fonts/`)
+
+#### `utilities`
+Python scripts and base classes for context builders.
 
 ### `source`
 Contains repositories with source files. This should be modified somehow.
