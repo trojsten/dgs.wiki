@@ -15,21 +15,23 @@ Please restrict yourself to round braces. For correct sizing, use `\left(` a `\r
     $\left(x+y\right)^3 = x^3 + 3x^2y + 3xy^2 + y^3$
 
 Absolute values are written similarly:
-
-    $\left|x^2 - 1\right|$
+```
+$\left|x^2 - 1\right|$
+```
 
 ## Block mathematics
 Always keep block mathematics as blocks:
-
-    $$
-        E = mc^2.
-    $$ {eq:mc2}
+```
+$$
+    E = mc^2.
+$$ {eq:mc2}
+```
 
 ## Long equations
 Keep your lines short at all times. The equation is a part of a sentence, and must use proper punctuation.
-
-    $$
-        x_{1, 2}
-            = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}.
-    $$
-      
+```
+$$
+    x_{1, 2}
+        = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}.
+$$
+```
