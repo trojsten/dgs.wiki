@@ -47,7 +47,7 @@ Things may be lost in translation sometimes though: either we might have introdu
 some errors into the English translation, or you erred independently.
 In any case, this is a big problem if it is not found before the competition.
 
-You do not need to translate `solution.md` if your local team does not wish to produce a booklet.
+You do not need to translate `solution.md` if your translation team does not wish to produce a booklet.
 
 ### Tier 2
 Translate and recalculate the problem as stated in your language.
