@@ -7,12 +7,13 @@ All math mode input passes through `pandoc` without change and is left to be ren
 - if you do not know how to type a symbol, [this](http://detexify.kirelabs.org/classify.html) might help
 
 ## Fractions
-For fractions use `$\frac{numerator}{denominator}$`. Do not use `dfrac` unless absolutely necessary.
+For fractions use `$\frac{numerator}{denominator}$`. Do not use `dfrac` unless absolutely necessary, except in Náboj `answer.md`.
 
 ## Braces
 Please restrict yourself to round braces. For correct sizing, use `\left(` a `\right)`, except in simple functions like `f(x)`.
-
-    $\left(x+y\right)^3 = x^3 + 3x^2y + 3xy^2 + y^3$
+```
+$\left(x+y\right)^3 = x^3 + 3x^2y + 3xy^2 + y^3$
+```
 
 Absolute values are written similarly:
 ```
