@@ -1,28 +1,32 @@
-DeGeŠ používa na zadania Markdown, konkrétne Github-flavoured Markdown (GFM). Na úvodné zoznámenie by mal dobre poslúžiť ľubovoľný návod pre Markdown.
+DeGeŠ uses Markdown, more specifically Github-flavoured Markdown (GFM). Most Markdown tutorials should be suitable.
 
-## Poznámky pod čiarou
-Klasická markdownová syntax:
+## Footnotes
+If you want a comment that is extracted from the main text
+```
+This is how you write a footnote.^[It really is here!]
+```
 
-    Takto sa napíše poznámka pod čiarou.^[Naozaj je tu!]
+## Hyperlinks
+A hidden link
+```
+[hidden link](http://www.hidden.link.org/)
+```
 
-## Odkazy na URL
-Klasická markdownová syntax:
+or a plaintext one:
+```
+<http://www.direct.link.org/>
+```
 
-    [odkaz](http://odkaz.com/)
+## Cross-references
+DeGeŠ uses `pandoc-crossref`. To refer to an equation, write
+```
+$$
+    E = mc^2
+$$ {#eq:emc2}
+```
+and then in text
+```
+As we have seen in equation [-@eq:emc2], ...
+```
 
-alebo ak sa má priamo zobraziť skutočná URL:
-    
-    <http://www.odkaz.com/>
-
-## Cross-referencie
-Používame rozšírenie `pandoc-crossref`. Ak chceš vytvoriť na rovnici label, vyzerá to takto:
-
-    $$
-        E = mc^2
-    $$ {#eq:emc2}
-
-A následne sa na ňu môžeš odkázať v ďalšom texte.
-
-    Ako sme videli v rovnici [-@eq:emc2], ...
-
-Kvôli správnemu zobrazeniu treba používať prefix `eq:` pre rovnice, `fig:` pre obrázky a `tbl:` pre tabuľky. `-` na začiatku znamená, že do textu nebude pridané slovo "Rovnica", resp. jeho ekvivalent. Kvôli slovenskému skloňovaniu odporúčame používať to takto a typ referencie napísať ručne a správne vyskloňovaný.
+To display everything correctly you should add prefix `eq:` for equations, `fig:` for figures and `tbl:` for tables. `-` signals that the word "Equation" will not be displayed. Especially in languages which require proper declension this is reommended.
