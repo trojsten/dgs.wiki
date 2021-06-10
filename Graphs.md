@@ -1,0 +1,1 @@
+You can add Gnuplot graphs directly as `gp` scripts. You can also use data from an external `.dat` file. Its name is not important since only your `gp` script will refer to it, but please refrain from using exotic characters or spaces.
