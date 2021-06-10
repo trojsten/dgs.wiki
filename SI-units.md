@@ -39,6 +39,7 @@ renders as
 ```
 1° 24’ 17”
 ```
+You should absolutely **NEVER** use workarounds such as `\textcircle`.
 
 ## Ranges
 For ranges, you may use `\SIrange{from}{to}{unit}`. Default separator is `–`.
