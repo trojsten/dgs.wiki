@@ -21,18 +21,22 @@ $\left|x^2 - 1\right|$
 ```
 
 ## Block mathematics
-Always keep block mathematics as blocks:
+Always keep block mathematics as blocks. The equation is a part of a sentence, and must use proper punctuation.
 ```
+...so we now see that
 $$
     E = mc^2.
 $$ {eq:mc2}
 ```
 
 ## Long equations
-Keep your lines short at all times. The equation is a part of a sentence, and must use proper punctuation.
+Keep your lines short at all times. Break at `=` signs or operators and move them to the next line.
 ```
+So the total impulse is
 $$
-    x_{1, 2}
-        = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}.
+    \Delta v_{\mathrm{II}}
+        = \Delta v_{\mathrm{IIab}} + \Delta v_{\mathrm{IIc}}
+        = \left(\sqrt{\frac{2\xi}{\xi + 1}} + \sqrt{\frac{1}{\xi}}
+            - \sqrt{\frac{2}{\xi\left(\xi + 1\right)}}\right) v_1.
 $$
 ```
