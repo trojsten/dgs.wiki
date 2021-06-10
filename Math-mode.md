@@ -1,4 +1,4 @@
-All mathematics pass through `pandoc` without change and is left to be rendered by XeLaTeX or MathJAX.
+All math mode input passes through `pandoc` without change and is left to be rendered by XeLaTeX or MathJAX.
 
 # General rules
 - pay attention to braces, especially matching left and right ones
