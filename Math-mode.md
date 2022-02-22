@@ -30,7 +30,17 @@ $$ {eq:mc2}
 ```
 
 ## Equation numbering
-Equations are typically numbered by their order within a problem. Use `pandoc-crossef` notation for [[Markdown#cross-references]].
+Equations are typically numbered by their order within a problem. Use `pandoc-crossef` notation for [[Markdown|cross-references]].
+```
+...so we now see that
+$$
+    E = mc^2.
+$$ {eq:mc2}
+
+As we have shown in [-@eq:mc2], ...
+```
+
+will render as "As we have shown in equation 3.2.1, ...".
 
 ## Long equations
 Keep your lines short at all times. Break at `=` signs or operators and move them to the next line.
