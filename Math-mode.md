@@ -29,6 +29,9 @@ $$
 $$ {eq:mc2}
 ```
 
+## Equation numbering
+Equations are typically numbered by their order within a problem. Use `pandoc-crossef` notation for [[cross-references]].
+
 ## Long equations
 Keep your lines short at all times. Break at `=` signs or operators and move them to the next line.
 ```
