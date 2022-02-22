@@ -30,7 +30,7 @@ $$ {eq:mc2}
 ```
 
 ## Equation numbering
-Equations are typically numbered by their order within a problem. Use `pandoc-crossef` notation for [[Markdown|cross-references]].
+Equations are typically numbered by their order within a problem. Use `pandoc-crossref` notation for [[cross-references|Markdown]].
 ```
 ...so we now see that
 $$
