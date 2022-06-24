@@ -1,4 +1,4 @@
-You can add Gnuplot graphs directly as `gp` scripts. You can also use data from an external `.dat` file. Its name is not important since only your `gp` script will refer to it, but please refrain from using exotic characters or spaces. DeGeŠ prepends some basic settings, so you only need to set the plotting area, but it can be overridden if needed.
+You can add Gnuplot graphs directly as `gp` scripts. You can also use data from an external file. Its name is not important for DeGeŠ -- as long as your `.gp` script can refer to it -- but it should have a `.dat` extension so that DeGeŠ `Makefile` will copy it. Please also refrain from using exotic characters or spaces. DeGeŠ prepends some basic settings, so you only need to set the plotting area, but it can be overridden if needed.
 
 ### Example file `xi.gp`
 ```
