@@ -2,6 +2,7 @@
 
 ## Structure
 DeGeŠ operates on the file system, using a concept of **nodes**. A node is a directory containing a valid `meta.yaml` metadata file.
+If the file is not present, the Makefile will likely not recognize the recipe; if it is malformed, the builder will most likely crash with an error message.
 
 For instance: in FKS, each volume has two semesters, each semester comprises three rounds, each round has seven problems, each problem has a title, author, formulation and a solution).
 
