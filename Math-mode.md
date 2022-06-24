@@ -53,3 +53,23 @@ $$
             - \sqrt{\frac{2}{\xi\left(\xi + 1\right)}}\right) v_1.
 $$
 ```
+
+## Aligned mathematics
+When you are showing a multitude of similar equations or simplifying an expression,
+it often looks much better when aligned to the `=` sign. Use the `&` symbol for alignment,
+along with `\\` at the end of each of the lines (possibly except the last one).
+```
+$$
+\begin{aligned}
+    c &= \left(a - b\right)^2, \\
+    c &= a^2 - 2ab + b^2. \\
+\end{aligned}
+$$
+```
+or an equivalent but non-standard extension of DeGeŠ,
+```
+$${
+    c &= \left(a - b\right)^2, \\
+    c &= a^2 - 2ab + b^2. \\
+}$$
+```
