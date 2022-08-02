@@ -23,10 +23,10 @@ DeGeŠ will convert and include pictures automatically based on the input extens
 | PDF       | PDF | PDF  |
 | GP        | PDF | PNG  |
 
-When first writing a solution, do not worry too much about the height, just set it to something sensible, like `50mm`. The caption can be long if needed. When referencing the picture, use `[-@fig:label]`. The prefix `fig` is important so that it is known that this is a figure, the `-` sign means that we do not want the word "picture" in the text.
+When first writing a solution, do not worry too much about the height, just set it to something sensible, like `50mm`. The caption can be long if needed. When referencing the picture, use `[-@fig:label]`. The prefix `fig` is important so that it is known that this is a figure, the `-` sign means that we do not want the word "picture" in the text (in particular, `pandoc-crossref` does not know about declension).
 
 ## Naming the pictures
 While the system itself can handle most picture names, it is **highly recommended** to name picture with sense and consideration.
 
 - the name should be descriptive (`pic1.svg` is **NOT** descriptive, `circular-orbit.svg` is).
-- be moderately verbose (`b.svg` is too little, `bowl.svg` is great, `bowl-spilling-over-to-the-right.svg` is too much).
+- be appropriately verbose (`b.svg` is too little, `bowl.svg` is great, `bowl-spilling-over-to-the-right.svg` is too much).
