@@ -18,7 +18,7 @@ Optionally picture files might be present, most often in `svg` format.
         * `solution.md` (different content) 
         * `answer.md` (different content)
         * `gravity.svg` (symlink to `../../english/planets/gravity.svg`)
-* `russian`
+* `polish`
     * (same structure)
 * (more languages)
 
