@@ -24,11 +24,7 @@ Even if you do not need units at all, you might need to format a number. `\num{n
 ```
 \num{3.64e16}
 ```
-renders a nice
-```
-3,64 . 10^16
-```
-with proper comma/decimal dot depending on the language.
+renders a nice $3.64 \cdot 10^{16}$ with proper comma/decimal dot, depending on the language.
 
 ## Angles
 `siunitx` also allows you to write angles `\ang{number}`. It takes either a decimal number, or degree/minute/second formats, separated by colons (without spaces:
