@@ -35,10 +35,7 @@ with proper comma/decimal dot depending on the language.
 ```
 \ang{1;24;17}
 ```
-renders as
-```
-1° 24’ 17”
-```
+renders as $1° 24' 17^"$.
 You should absolutely **NEVER** use workarounds such as `\textcircle`.
 
 ## Ranges
