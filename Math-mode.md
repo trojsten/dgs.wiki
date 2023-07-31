@@ -26,7 +26,7 @@ Always keep block mathematics as blocks. The equation is a part of a sentence, a
 ...so we now see that
 $$
     E = mc^2.
-$$ {eq:mc2}
+$$ {#eq:mc2}
 ```
 
 ## Equation numbering
@@ -35,7 +35,7 @@ Equations are typically numbered by their order within a problem. Use `pandoc-cr
 ...so we now see that
 $$
     E = mc^2.
-$$ {eq:mc2}
+$$ {#eq:mc2}
 
 As we have shown in [-@eq:mc2], ...
 ```
