@@ -6,8 +6,6 @@ DeGeŠ currently only supports single centered pictures with captions and labels
 - `PDF` can be used if nothing else is available -- `SVG` is typically preferable.
 - `GP` Gnuplot plots are supported as well.
 
-Filenames should **not** include spaces or underscores -- it works most of the time but it can introduce some really nasty bugs in LaTeX if you forget a `$` somewhere else. Please avoid them if you can.
-
 ## Including pictures
 Since 2021 DeGeŠ finally supports regular Markdown pictures
 
@@ -17,16 +15,18 @@ DeGeŠ will convert and include pictures automatically based on the input extens
 
 | file type | PDF | HTML |
 |:---------:|:---:|:----:|
-| PNG       | PNG | PNG  |
-| JPG       | JPG | JPG  |
-| SVG       | PDF | PNG  |
-| PDF       | PDF | PDF  |
-| GP        | PDF | PNG  |
+| `PNG`     | `PNG` | `PNG`  |
+| `JPG`     | `JPG` | `JPG`  |
+| `SVG`     | `PDF` | `SVG`  |
+| `PDF`     | `PDF` | `PDF`  |
+| `GP`      | `PDF` | `PNG`  |
 
-When first writing a solution, do not worry too much about the height, just set it to something sensible, like `50mm`. The caption can be long if needed. When referencing the picture, use `[-@fig:label]`. The prefix `fig` is important so that it is known that this is a figure, the `-` sign means that we do not want the word "picture" in the text (in particular, `pandoc-crossref` does not know about declension).
+When writing a fragment, do not worry too much about the height, just set it to something sensible, like `50mm`. The caption can be very long if needed. When referencing the picture, use `[-@fig:label]`. The prefix `fig` is important so that it is known that this is a figure, the `-` sign means that we do not want the word "Figure" in the text (in particular, `pandoc-crossref` does not know about declension in languages other than English, so it is done manually).
 
 ## Naming the pictures
 While the system itself can handle most picture names, it is **highly recommended** to name picture with sense and consideration.
+Filenames should **not** include underscores -- it works most of the time but it can introduce some really nasty bugs in LaTeX if you forget a `$` somewhere else. Please avoid them if you can. Do **not** use spaces under any circumstances.
 
-- the name should be descriptive (`pic1.svg` is **NOT** descriptive, `circular-orbit.svg` is).
-- be appropriately verbose (`b.svg` is too little, `bowl.svg` is great, `bowl-spilling-over-to-the-right.svg` is too much).
+- Use English names if possible, especially in Náboj.
+- The name should be descriptive (`pic1.svg` is **NOT** descriptive, `circular-orbit.svg` is).
+- Be reasonably verbose (`b.svg` is too little, `spilling-bowl.svg` is great, `bowl-spilling-over-to-the-right.svg` is too much).
