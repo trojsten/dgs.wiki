@@ -1,4 +1,6 @@
-Installation of DeGeŠ is currently not very well supported, as there are multiple dependencies that are not very easy to obtain and build. It has been done before though, and if you are feeling particularly brave, you are welcome to try it as well. There is a GitHub action that successfully creates the environment on GitHub server and runs the tests. This guide assumes
+Installation of DeGeŠ is currently not very well supported, as there are multiple dependencies that are not very easy to obtain and build. It has been done before though, and if you are feeling particularly brave, you are welcome to try it as well. There is a GitHub action that successfully creates the environment on GitHub server and runs the tests successfully. It has been tested on both Ubuntu and Debian 11.
+
+This guide assumes
 
  - a working Linux installation
  - some basic understanding of installing apt packages
@@ -61,3 +63,12 @@ If anything fails, this is most likely a problem on my part.
     pipenv run flake8 . --count --select=E9,F63,F7,F82 --show-source --statistics
     pipenv run flake8 . --count --exit-zero --max-complexity=10 --max-line-length=127 --statistics
     pipenv run python -m pytest
+
+### Building something
+Try to build something. If you have checked out the submodules and have the correct rights,
+there should be something in `source/seminar/test`. Run
+
+    `make output/seminar/testing/01/1/1/problems.pdf`
+
+to see if something happens. If there is a deluge of colourful messages and you can open
+`output/seminar/testing/01/1/1/problems.pdf`, then it is working.
