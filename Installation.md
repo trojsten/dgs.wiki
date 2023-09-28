@@ -47,6 +47,8 @@ This greatly improves the appearance of math in PDF.
     yes | sudo ./scripts/install
     yes | updmap-user --enable Map=MinionPro.map
 
+_Note that this step might take a long time (30 minutes or even more). There are lots of files to be built._
+
 ### DeGeŠ root class
 Now you may want to install the root document class of DeGeŠ to your local TeX,
 so that you may use `\documentclass{dgs}`.
