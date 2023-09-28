@@ -20,3 +20,44 @@ First update your `pip`:
 
 Then create the virtual environment using the bundled `Pipfile`:
 
+    pipenv install
+
+### Pandoc-crossref
+This pandoc filter is used to cross-reference equations and pictures in the documents. To install the supported version, run
+
+
+    wget https://github.com/lierdakil/pandoc-crossref/releases/download/v0.3.6.4/pandoc-crossref-Linux-2.9.2.1.tar.xz
+    tar -xf pandoc-crossref-Linux-2.9.2.1.tar.xz
+    mv ./pandoc-crossref "/usr/local/bin/pandoc-crossref"
+
+With newer `pandoc` versions you might need to use a different version. Check the version of your `pandoc` and `pandoc-types`,
+then find an appropriate version in the `releases` page.
+
+### MinionPro fonts
+While DeGeŠ can work with the default Minion Pro installation, it is highly recommended to build the fonts yourself.
+This greatly improves the appearance of math in PDF.
+
+    git clone https://github.com/sebschub/FontPro assets/fonts/FontPro
+    cd assets/fonts/FontPro
+    mkdir otf
+    cp ../../fonts/MinionPro/*.otf otf/
+    ./scripts/makeall MinionPro
+    yes | sudo ./scripts/install
+    yes | updmap-user --enable Map=MinionPro.map
+
+### DeGeŠ root class
+Now you may want to install the root document class of DeGeŠ to your local TeX,
+so that you may use `\documentclass{dgs}`.
+
+    DIR=$(dirname $0)
+    TEXHOME=`kpsewhich -var-value=TEXMFHOME`
+    mkdir -p $TEXHOME/tex/latex/
+    ln -s $PWD/core/tex/dgs.cls $TEXHOME/tex/latex/dgs.cls
+
+### Testing the installation
+Now you should verify the installation by running `flake8` and bundled tests.
+If anything fails, this is most likely a problem on my part.
+
+    pipenv run flake8 . --count --select=E9,F63,F7,F82 --show-source --statistics
+    pipenv run flake8 . --count --exit-zero --max-complexity=10 --max-line-length=127 --statistics
+    pipenv run python -m pytest
