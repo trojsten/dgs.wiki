@@ -9,10 +9,9 @@ This guide assumes
 First of all you need full installations of `XeLaTeX` and `pandoc`. This is not negotiable.
 
     sudo apt update
-    sudo apt install -y texlive-full texlive-fonts-extra librsvg2-bin lcdf-typetools
-    sudo apt install -y pandoc
+    sudo apt install -y pandoc texlive-full texlive-fonts-extra librsvg2-bin lcdf-typetools
 
-Furthermore, `librsvg2-bin` is used for converting `SVG` pictures to `PDF` and `PNG`.
+Package `librsvg2-bin` is used for converting `SVG` pictures to `PDF` and `PNG`.
 
 ### Python
 Python is used throughout the document generation process. We highly recommend using `pipenv` to manage your virtual environment.
@@ -35,7 +34,7 @@ This pandoc filter is used to cross-reference equations and pictures in the docu
 With newer `pandoc` versions you might need to use a different version. Check the version of your `pandoc` and `pandoc-types`,
 then find an appropriate version in the `releases` page.
 
-### MinionPro fonts
+### MinionPro fonts (optional but highly recommended)
 While DeGeŠ can work with the default Minion Pro installation, it is highly recommended to build the fonts yourself.
 This greatly improves the appearance of math in PDF.
 
