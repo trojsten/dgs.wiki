@@ -29,4 +29,4 @@ and then in text
 As we have seen in equation [-@eq:emc2], ...
 ```
 
-To display everything correctly you should add prefix `eq:` for equations, `fig:` for figures and `tbl:` for tables. `-` signals that the word "Equation" will not be displayed. Especially in languages which require proper declension this is reommended.
+To display everything correctly you should add prefix `eq:` for equations, `fig:` for figures and `tbl:` for tables. `-` signals that the word "Equation" will not be displayed. Especially in languages which require proper declension this is recommended.
