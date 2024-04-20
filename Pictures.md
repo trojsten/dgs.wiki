@@ -36,7 +36,44 @@ Filenames should **not** include underscores -- it works most of the time but it
 After successful installation of the Inkscape app, open it and start working :).
 For beginners, there are a few useful shortcuts:
 
-- Ctrl = shifting the view in vertical direction
-- Shift + scrolling = shifting the view in vertical direction
-- Ctrl + scrolling = zooming in and out
-- Ctrl + Shift + scrolling = rotating the view
+- `Ctrl` = shifting the view in vertical direction,
+- `Shift` + scrolling = shifting the view in vertical direction,
+- `Ctrl` + scrolling = zooming in and out,
+- `Ctrl` + Shift + scrolling = rotating the view.
+
+Other handy shortcuts will be introduced later...
+For most cases, you will need to draw graphs, curves, circuits, spheres... These subjects are quite simple and very good for a beginners "getting to know" Inkscape. First of all, it is very useful to display the page grid, which can be done in the `View` -> `Gridelines`. Moreover, "snapping to gridlines" should be enabled in the right panel.
+
+![inks01](https://github.com/trojsten/dgs/assets/18152791/2b77b108-f204-4c61-9265-1d4f0590e26c)
+
+### Graphs
+
+For starting a straight line, clicking the "bezier curve" in the left panel or tapping "b". Then click anywhere on the blank page (if snapping is enabled, the beginning point might be moved to one of the gridline nodes) to start a line (the line is red). To draw, just drag mouse anywhere in the page and click. After this, your line has a green colour, and you have several options what to do next:
+
+- tap "Enter" to draw the line,
+- click somewhere else to make a new node,
+- tap "Delete" to remove the last drawn node,
+- tap "Esc" to remove the line completely.
+
+![inks02](https://github.com/trojsten/dgs/assets/18152791/b4b17df0-2b9e-486c-a00b-3987879af271)
+![inks04](https://github.com/trojsten/dgs/assets/18152791/cf22a941-7947-437d-ab79-0175b39d5b0e)
+
+When starting a new node (even the first one), if you hold the mouse after clicking, you can make a curved line. If you hold `Ctrl` while drawing a line, you can draw a line under a fixed angle in 15° increments.
+
+Each line (or object) can be further edited in the "Fill and stroke window" or using `Shift` + `Ctrl` + `f`. In this window, you can edit the line (or object) thickness, style, colour, fill colour, and line endings. You can choose to add an arrow at the ends, or on each node as well.
+
+![inks05](https://github.com/trojsten/dgs/assets/18152791/ecd28d3d-af75-4aeb-940e-d99b1b097c97)
+
+With this set of tools, you should be able to draw a graph.
+
+![image](https://github.com/trojsten/dgs/assets/18152791/24453b79-c916-45d4-a35d-d1195f7ea42e)
+
+There are a few things to beware - the major gridlines should always be on top of the minor gridlines. This is done via the `page up` and `page down` buttons, or managing the object stacking in the `Object`. Moreover, the line intersections should be clear - it is best to choose full lines to avoid this problem.
+
+![inks09](https://github.com/trojsten/dgs/assets/18152791/73b633b6-78d7-4fac-9a51-d4af0cc01290)
+
+### Paraboles, hyperboles
+The safest approach to drawing (considering precision) is to always draw straight lines, and only after drawing a straight lines, adding the curving via nodes. To view all nodes on the drawn lines, "editing lines" in the left panel or tap "n".
+
+![image](https://github.com/trojsten/dgs/assets/18152791/d3e9edc0-9c88-40f9-8299-001131150a33)
+ 
