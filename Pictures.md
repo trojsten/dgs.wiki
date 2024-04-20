@@ -30,3 +30,13 @@ Filenames should **not** include underscores -- it works most of the time but it
 - Use English names if possible, especially in Náboj.
 - The name should be descriptive (`pic1.svg` is **NOT** descriptive, `circular-orbit.svg` is).
 - Be reasonably verbose (`b.svg` is too little, `spilling-bowl.svg` is great, `bowl-spilling-over-to-the-right.svg` is too much).
+
+## Inkscape for seminar and Náboj
+
+After successful installation of the Inkscape app, open it and start working :).
+For beginners, there are a few useful shortcuts:
+
+- Ctrl = shifting the view in vertical direction
+- Shift + scrolling = shifting the view in vertical direction
+- Ctrl + scrolling = zooming in and out
+- Ctrl + Shift + scrolling = rotating the view
