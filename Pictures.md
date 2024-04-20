@@ -39,7 +39,8 @@ For beginners, there are a few useful shortcuts:
 - `Ctrl` = shifting the view in vertical direction,
 - `Shift` + scrolling = shifting the view in vertical direction,
 - `Ctrl` + scrolling = zooming in and out,
-- `Ctrl` + Shift + scrolling = rotating the view.
+- `Ctrl` + `Shift` + scrolling = rotating the view
+- `Ctrl` + `d` = duplicate the selected line / object / couple of objects.
 
 Other handy shortcuts will be introduced later...
 For most cases, you will need to draw graphs, curves, circuits, spheres... These subjects are quite simple and very good for a beginners "getting to know" Inkscape. First of all, it is very useful to display the page grid, which can be done in the `View` -> `Gridelines`. Moreover, "snapping to gridlines" should be enabled in the right panel.
@@ -72,8 +73,13 @@ There are a few things to beware - the major gridlines should always be on top o
 
 ![inks09](https://github.com/trojsten/dgs/assets/18152791/73b633b6-78d7-4fac-9a51-d4af0cc01290)
 
-### Paraboles, hyperboles
-The safest approach to drawing (considering precision) is to always draw straight lines, and only after drawing a straight lines, adding the curving via nodes. To view all nodes on the drawn lines, "editing lines" in the left panel or tap "n".
+### Parabolas, hyperboles
+The safest approach to drawing (considering precision) is to always draw straight lines, and only after drawing a straight line, adding the curving via nodes. To view all nodes on the drawn lines, "editing lines" in the left panel or tap "n".
 
 ![image](https://github.com/trojsten/dgs/assets/18152791/d3e9edc0-9c88-40f9-8299-001131150a33)
- 
+
+After accessing this mode, you can add or remove nodes to the selected lines, join or disconnect the selected nodes, or change node styles. Selected nodes are blue, inactive modes are white. After selecting a node and making it symmetrical, blue lines appear. Through these, the curving of the node can be adjusted.
+
+![inks11](https://github.com/trojsten/dgs/assets/18152791/c2a423a2-b398-49e0-949f-4f95c5e5337e)
+![inks12](https://github.com/trojsten/dgs/assets/18152791/4b2111fb-15f0-4a48-a56b-8634a2dbc938)
+![inks15](https://github.com/trojsten/dgs/assets/18152791/01619ac2-ad0d-4bc6-8ed2-2e8adad44c9d)
