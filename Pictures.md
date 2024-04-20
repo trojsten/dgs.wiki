@@ -67,7 +67,7 @@ Each line (or object) can be further edited in the "Fill and stroke window" or u
 
 With this set of tools, you should be able to draw a graph.
 
-![image](https://github.com/trojsten/dgs/assets/18152791/24453b79-c916-45d4-a35d-d1195f7ea42e)
+![inks06](https://github.com/trojsten/dgs/assets/18152791/2db21971-41ba-4947-9bff-5fd45ff8e400)
 
 There are a few things to beware - the major gridlines should always be on top of the minor gridlines. This is done via the `page up` and `page down` buttons, or managing the object stacking in the `Object`. Moreover, the line intersections should be clear - it is best to choose full lines to avoid this problem.
 
