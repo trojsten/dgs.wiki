@@ -96,3 +96,7 @@ For drawing a resistor, it is even simpler. However, there are a few options wit
 
 ![inks18](https://github.com/trojsten/dgs/assets/18152791/43f66dbb-c33d-49d5-966d-0f49e66eca17)
 ![inks17](https://github.com/trojsten/dgs/assets/18152791/10219507-99e9-4356-b5fd-f88b365f9ed2)
+
+Another thing to prepare beforehand is the voltage source. You will need to draw a few lines and add the `+` and `-` signs. Drawing text, you should have the Minion Pro font installed (you might need to start the installation through "Install for all users" and restart Inkscape). When trying to type the `+` sign, you will clash with the innate shortcut settings of Inkscape. Therefore, you need to paste the plus signs as a symbol copied somewhere else... The same with the minus sign. In the text mode, you can select your font, font size, alignment, and other. A useful button is the "select all text with the same font", which comes in handy, when you have a lot of text in your drawing, so you can type it beforehand and then select and adjust it all at once.
+
+![inks19](https://github.com/trojsten/dgs/assets/18152791/3483fa64-cc7e-475e-9f13-51a489636d7e)
