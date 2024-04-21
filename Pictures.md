@@ -82,4 +82,17 @@ After accessing this mode, you can add or remove nodes to the selected lines, jo
 
 ![inks11](https://github.com/trojsten/dgs/assets/18152791/c2a423a2-b398-49e0-949f-4f95c5e5337e)
 ![inks12](https://github.com/trojsten/dgs/assets/18152791/4b2111fb-15f0-4a48-a56b-8634a2dbc938)
-![inks15](https://github.com/trojsten/dgs/assets/18152791/01619ac2-ad0d-4bc6-8ed2-2e8adad44c9d)
+![inks15](https://github.com/trojsten/dgs/assets/18152791/75da9c71-8452-4b5b-a899-039f93cb30ab)
+
+### Circuits
+
+Quite often, there is a need to draw an electric circuit. Considering the variability of used components - resistors, bobbins, generators, ... - it is very useful to prepare a template inkscape file, where the are already drawn, and just copy them when needed. Connection between the copied items is made using the node mode described in the previous file.
+
+For drawing a bobbin, again, everything was already said in the previous section. Here, several steps of a bobbin drawing are shown.
+
+![inks16](https://github.com/trojsten/dgs/assets/18152791/79ac7ec7-15c2-41d5-8aac-557892fd46c4)
+
+For drawing a resistor, it is even simpler. However, there are a few options with different pros and cons. The simplest way is to draw a rectangle with white filling an draw a line behind it. Another one is to keep the rectangle empty and disconnect the line at the edges of the rectangle. For both cases, it is best to group the objects and lines with `Ctrl` + `g`, just to make it easier with handling these objects. Ungrouping them is done holding `Ctrl` + `Shift` + `g`. Moreover, if you are not using the gridlines, centering the objects is done in the "Transformation" window (accessible with `Shift` + `Ctrl` + `m`). Pay attention to which object you are centering the objects (the list on top of this window).
+
+![inks18](https://github.com/trojsten/dgs/assets/18152791/43f66dbb-c33d-49d5-966d-0f49e66eca17)
+![inks17](https://github.com/trojsten/dgs/assets/18152791/10219507-99e9-4356-b5fd-f88b365f9ed2)
