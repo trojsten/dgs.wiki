@@ -1,36 +1,38 @@
 ## Text
-At the beginning off the process you should have access to the English translation of the problems,
-already copied in the directory of your language along with symbolic links to all images.
-Each problem resides in its own directory and has three files: `problem.md`, `solution.md` and `answer.md`.
-Optionally picture files might be present, most often in `svg` format.
+At the beginning off the process you should have access to the English translation of the problems.
+Each problem resides in its own directory.
+There should be a globally available `answer.md` containing the short answer (exceptions apply),
+optionally some picture or graph files, and a subdirectory for every language.
 
 ### Example
 
-* `english`
-    * `planets`
+* `planets`
+    * `en`
         * `problem.md`        
         * `solution.md`
-        * `answer.md`
-        * `gravity.svg`
-* `hungarian`
-    * `planets`
-        * `problem.md` (different content)    
-        * `solution.md` (different content) 
-        * `answer.md` (different content)
-        * `gravity.svg` (symlink to `../../english/planets/gravity.svg`)
-* `polish`
-    * (same structure)
-* (more languages)
+        * [`answer-extra.md`]
+    * `hu`
+        * `problem.md`
+        * `solution.md`
+        * [`answer-extra.md`]
+    * `pl`
+        * (same structure)
+    * `gravity.svg`
+    * `answer.md`
+    * [`answer-interval.md`]
+    * [`answer-also.md`]
+
+If the answer is not universal and has to be translated, or an untranslatable extra content is required,
+include a file named `answer-extra.md` in your translation.
 
 ## Images
-Please ensure that all problems contain appropriate images (either deduce from context, or compare with the `english` version).
-Most of the time pictures are identical across all translations, in this case there only should be symlinks to the `slovak` version.
+The images should be universally understandable and no translations should be required.
 
 You need to include the `![](){}` macro so that the correct image is included in the text.
 Again, this **should** already be there in the English translation provided to you,
-but please make sure this is actually the case. It is unfortunate if this is found during the competition.
-The macro should not be modified, except for its caption (only in solutions, images in problems
-do not have captions, the first `[]` pair should be empty).
+but please make sure this is actually the case. It is very unfortunate if this is found during the competition.
+The macro should not be modified, except for its caption (only in solutions -- images in problems
+do not have captions, so the first `[]` pair should be empty).
 
 ## Constants
 There is a global `YAML` file containing all the constants needed for constant tables. This ensures different translations all use
