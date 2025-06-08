@@ -26,14 +26,33 @@ These are available as a global variable `const`.
 (§ const.gforce.exact §)
 ```
 
-### `full`
+### Definition
+There are four keys associated with every constant:
+
+#### Symbol
+The preferred symbol for the constant, in TeX notation (use underscores for subscript or `\Symbol`s).
+Will be automatically enclosed in `$...$` for TeX output.
+
+#### Value
+The value of the constant, with the highest possible precision.
+
+#### Unit
+The physical unit associated with the constant, (currently) in the `siunitx` format.
+
+#### Digits
+A non-negative integer: the number of digits to be preferrably used.
+For instance the recommended value for standard gravity might be 10 (so `digits` = 1),
+but for the radius of the Earth it's 6371 (so `digits` = 4)
+
+### Usage
+#### `full`
 Renders a full `siunitx` representation:
 ```
 (§ const.gravity.full §)
 ```
 becomes
 ```
-   \qty{6.67e-11}{\newton\per\kilo\gram\squared\per\metre\squared}
+\qty{6.674e-11}{\newton\per\kilo\gram\squared\per\metre\squared}
 ```
 
 
