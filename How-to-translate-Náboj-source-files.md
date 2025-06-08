@@ -42,9 +42,10 @@ and this proves Pythagoras was actually right.
   - In math, please break lines **before** operators (only if the line would be too long otherwise)
 ```
 $$
-    S = \Int[0][2\pi]{r}{r}
-      = \pi r^2.
-$$
+    S =
+    \Int[0][2\pi]{r}{r} =
+    \pi r^2.
+$$ {#eq:circle:S}
 ```
 
 ### Quotation marks
@@ -57,11 +58,11 @@ will be output as Тинка уже 2 недели валяется на «пл�
 
 ### SI units
 The `siunitx` package is configured for every language.
-You should always use dots `.` as decimal separators in `\SI` and `\num` commands, they will be output correctly in the PDF files.
-In Russian, keep units as original, they will be output in Cyrillic.
+You should always use dots `.` as decimal separators in `\qty` and `\num` commands, they will be output correctly in the PDF files.
+In Russian or Farsi keep units as original, they will be output in the appropriate script.
 
 ```
-\SI{2.5}{\kilo\gram\per\metre}
+\qty{2.5}{\kilo\gram\per\metre}
 ```
 
 will be output as 2.5 кг/м in Russian and 2,5 kg/m in Czech.
@@ -83,7 +84,7 @@ should become
   
 ### Please do not translate
 
- - custom tags `@E` themselves
+ - custom tags such as `@E` themselves
  - LaTeX commands, such as `\text`, `\left(`, `\right)`, `\mathrm`, `\begin{aligned}`, `\end{aligned}`...
  - problem directory names or any file names (`problem.md`, `meta.yaml`, picture files...)
  - cross-reference labels, such as `{#eq:angles}` or `[-@fig:wheel]`
