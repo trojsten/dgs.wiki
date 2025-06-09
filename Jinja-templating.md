@@ -3,20 +3,34 @@ By default, each DGS leaf file should be able to process its associated context 
 ## Values
 If there is a `values` dict provided, all of its keys are available in the local context.
 
+File `meta.yaml`:
+```
+values:
+    a: 57
+    b: 3.415e11
+    c: 1.2e-33
+```
 
 you may write
 
 ```
-Since we know that
+The results is (§ (a * b / c)|numsci(3) §).
 ```
 
-## Filters
-All values can be further filtered. Standard Jinja filters can be used.
-```
-(§ sin(alpha) + cos(beta) §)
-```
-
+## Functions
 Many common mathematical functions and constants are also available, such as `sin`, `cos`, `tan`, `log`, `pi` and so on.
+```
+(§ (sin(alpha) + cos(beta)) §)
+```
+
+### Formatting filters
+All values can be further filtered. Standard Jinja filters can be used. In addition to them, `dgs` also provides
+simple formatting shorthands:
+
+- `float(precision: int = 3)`, used as `(§ pi|float(6) §)` → `3.141593`
+- `sci(precision: int = 3)`, used as `(§ factorial(10)|sci §)` → `3.63e10`
+- `num`, which also wraps the expression in `\num{...}` for LaTeX output
+- `numsci`, which does the same but with scientific notation 
 
 ## Constants
 DGS maintains an internal database of physical constants in `core/data/constants.yaml`.
