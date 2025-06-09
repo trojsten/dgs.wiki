@@ -45,18 +45,18 @@ There are four keys associated with every constant:
 
 #### Symbol
 The preferred symbol for the constant, in TeX notation (use underscores for subscript or `\Symbol`s).
-Will be automatically enclosed in `$...$` for TeX output.
+This should always be enclosed in `$...$` for TeX output.
 
 #### Value
-The value of the constant, with the highest possible precision.
+The value of the constant, with the highest available precision.
 
 #### Unit
 The physical unit associated with the constant, (currently) in the `siunitx` format.
 
 #### Digits
 A non-negative integer: the number of digits to be preferrably used.
-For instance the recommended value for standard gravity might be 10 (so `digits` = 1),
-but for the radius of the Earth it's 6371 (so `digits` = 4)
+For instance the recommended value for standard gravity might be 10 instead of 9.80665 (so `digits` = 1),
+but for the radius of the Earth it's 6371 (so `digits` = 4).
 
 ### Usage
 #### `full`
@@ -66,12 +66,11 @@ Renders a full `siunitx` representation:
 ```
 becomes
 ```
-\qty{6.674e-11}{\newton\per\kilo\gram\squared\per\metre\squared}
+\qty{6.6743e-11}{\newton\per\kilo\gram\squared\per\metre\squared}
 ```
-
 
 ### `exact`
 
 ### `approx`
 
-###
+### `full_approx`
