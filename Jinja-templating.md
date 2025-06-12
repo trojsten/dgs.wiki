@@ -39,10 +39,10 @@ Many common mathematical functions and constants are also available, such as `si
 All values can be further filtered. Standard Jinja filters can be used. In addition to them, `dgs` also provides
 simple formatting shorthands:
 
-- `float(precision: int = 3)`, used as `(§ pi|float(6) §)` → `3.141593`
-- `sci(precision: int = 3)`, used as `(§ factorial(10)|sci §)` → `3.63e10`
+- `float(precision: int = 3)`, used as `(§ pi|float(6) §)` or `(§ pi|f6 §)` → `3.141593`
+- `sci(precision: int = 3)`, used as `(§ factorial(10)|gen §)` or `(§ factorial(10)|g §)` → `3.63e10`
 - `num`, which also wraps the expression in `\num{...}` for LaTeX output
-- `numsci`, which does the same but with scientific notation 
+- `numgen` or `ng`, which does the same but with scientific notation 
 
 ## Constants
 DGS maintains an internal database of physical constants in `core/data/constants.yaml`.
