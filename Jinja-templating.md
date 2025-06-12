@@ -12,9 +12,21 @@ values:
 ```
 
 you may write
-
 ```
-The results is (§ (a * b / c)|numsci(3) §).
+The result is (§ (a * b / c)|g4 §).
+```
+which outputs
+```
+The result is 1.622e44.
+```
+
+or
+```
+The result is $(§ (a * b / c)|ng4 §)Ł.
+```
+which outputs
+```
+The result is $\num{1.622e44}$.
 ```
 
 ## Functions
