@@ -20,9 +20,9 @@ which outputs
 The result is 1.622e44.
 ```
 
-or
+or for direct TeX + `siunitx` output (note the `$...$`):
 ```
-The result is $(§ (a * b / c)|ng4 §)Ł.
+The result is $(§ (a * b / c)|ng4 §)$.
 ```
 which outputs
 ```
