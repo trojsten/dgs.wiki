@@ -1,10 +1,44 @@
-By default, each DGS leaf file should be able to process its associated context.
-This is built from the local `meta.yaml` file, and includes the module constants.
+By default, each DGS leaf file is able to process its associated context.
+This is built from 
+
+- local `meta.yaml` file, which contains variables for the particular file,
+- module `meta.yaml` file, which is specific to the module in question,
+- and global context, which contains a list of real-world constants.
+
+The context can contain primitive values or `PhysicsQuantity` objects
+that can be used in any computation. While Jinja2 is not Turing-complete,
+all simple expressions are supported. Loops and iterations are possible
+but clunky at the moment, so we do not recommend using them.
+
+## Leaf metadata
+The local context is stored in `meta.yaml` and its schema is specified
+in the module definition. For instance Náboj problems store the list of
+authors and tags that specify area of physics relevant to the problem.
+
+For templating, two keys are important, as their contents will be made available inside the template.
+These are `values`, for variables that can be accessed inside the document,
+and `eq`, which contain equations or other fragments of math to be used.
+This is especially useful for multilingual documents where certain parts,
+like equations, are often included in multiple translations verbatim.
+
+A typical `meta.yaml` file might look like this:
+```
+authors: ["Pat", "Mat"]
+tags: ["statics", "troll"]
+values:
+    d:
+         magnitude: 1.5
+         unit: "metre"
+    q:
+         magnitude: 3.14
+         unit: "kg/m^3"
+eq:
+    newton: "F = m \cdot a"
 
 ## Values
 If there is a `values` dict provided, all of its keys are available in the local context.
-These may be integers, floating-point numbers, strings or physical variables,
-that will be parsed and preprocessed by `pint`.
+These may be integers, floating-point numbers, strings or physical variables in special
+dict format, which are parsed and preprocessed by `pint` into `PhysicalQuantity` objects.
 
 File `meta.yaml`:
 ```
@@ -15,9 +49,12 @@ values:
     V_0:
         magnitude: 1.5
         unit: "litre"
+    a_0:
+        magnitude: 9.41198
+        unit: "m/s^2"
 ```
 
-you may write
+Then you may write
 ```
 The result is (§ (a * b / c)|g4 §).
 ```
@@ -25,8 +62,7 @@ which outputs
 ```
 The result is 1.622e44.
 ```
-
-or for direct TeX + `siunitx` output (note the `$...$`):
+or better, for direct TeX + `siunitx` output (note the `$...$`):
 ```
 The result is $(§ (a * b / c)|ng4 §)$.
 ```
@@ -38,37 +74,40 @@ The result is $\num{1.622e44}$.
 ## Functions
 Many common mathematical functions and constants are also available, such as `sin`, `cos`, `tan`, `log`, `pi` and so on.
 ```
-(§ (sin(alpha) + cos(beta)) §)
+(§ (sin(alpha) + cos(beta) * log(2 * pi)) §)
 ```
 
 ## Formatting filters
-All values can be further filtered. Standard Jinja filters can be used. In addition to them, `dgs` also provides
-simple formatting shorthands:
+All values can be further filtered. Standard Jinja filters can be used.
+In addition to them, `dgs` also provides simple formatting shorthands:
 
 - `float(precision: int = 3)`, used as `(§ pi|float(6) §)` or `(§ pi|f6 §)` → `3.141593`
-- `gen(precision: int = 3)`, used as `(§ factorial(10)|gen §)` or `(§ factorial(10)|g §)` → `3.63e10`
+- `gen(precision: int = 3)`, used as `(§ factorial(10)|gen §)` or `(§ factorial(10)|g §)` → `3.63e7`
 - `num`, which also wraps the expression in `\num{...}` for LaTeX output
-- `numfloat` or `nf`, which does the same but with scientific notation
+- `numfloat` or `nf`, which does the same but with float notation
 - `numgen` or `ng`, which does the same but with scientific notation
-- all of them are available with precision, e.g. `|nf3` or `|ng6`, up to 10
+- all of them are available with specific precision, e.g. `|nf3` or `|ng6`, up to 9
 
 Filters cannot be chained, but can be called on complex expressions, such as
 ```
-so the final result is
+...so the final result is
 $$
-    (§ (sin(a + b) * (c^3))|f3 §).
+    (§ (3 * sqrt(sin(a + b) * log(c^3)) - 2)|f3 §).
 $$
 ```
 
-Note the outermost pair of parentheses, these are necessary, otherwise the filter would only bind to `(c^3)`.
+Note the outermost pair of parentheses -- these are necessary,
+otherwise the filter would only bind to `2`.
 
 ## Constants
 DGS maintains an internal database of physical constants in `core/data/constants.yaml`.
-These are made available to authors as a global variable `const`.
-Please do not 
-
+These are made available to the authors as a global variable `const`.
 ```
-(§ const.gforce.exact §)
+(§ const.gforce §)
+```
+outputs
+```
+\SI{9.80665}{\metre\per\second\squared}
 ```
 
 ### Definition
@@ -99,12 +138,12 @@ becomes
 ```
 \qty{6.6743e-11}{\newton\per\kilo\gram\squared\per\metre\squared}
 ```
+#### `magnitude`
 
-### `exact`
+Only the magnitude is output, without any units.
+Most often you should not use this.
 
 ### `approx`
 Use for obtaining an approximated value (truly rounded, not just a visual representation).
 This is useful for simplified calculations, for instance in problems where g = 10 m/s²,
 because using the precise value would not contribute anything interesting or important.
-
-### `full_approx`
