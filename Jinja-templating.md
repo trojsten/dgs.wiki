@@ -1,4 +1,5 @@
-By default, each DGS leaf file should be able to process its associated context from the related `meta.yaml` file.
+By default, each DGS leaf file should be able to process its associated context.
+This is built from the local `meta.yaml` file, and includes the module constants.
 
 ## Values
 If there is a `values` dict provided, all of its keys are available in the local context.
@@ -35,18 +36,31 @@ Many common mathematical functions and constants are also available, such as `si
 (§ (sin(alpha) + cos(beta)) §)
 ```
 
-### Formatting filters
+## Formatting filters
 All values can be further filtered. Standard Jinja filters can be used. In addition to them, `dgs` also provides
 simple formatting shorthands:
 
 - `float(precision: int = 3)`, used as `(§ pi|float(6) §)` or `(§ pi|f6 §)` → `3.141593`
-- `sci(precision: int = 3)`, used as `(§ factorial(10)|gen §)` or `(§ factorial(10)|g §)` → `3.63e10`
+- `gen(precision: int = 3)`, used as `(§ factorial(10)|gen §)` or `(§ factorial(10)|g §)` → `3.63e10`
 - `num`, which also wraps the expression in `\num{...}` for LaTeX output
-- `numgen` or `ng`, which does the same but with scientific notation 
+- `numfloat` or `nf`, which does the same but with scientific notation
+- `numgen` or `ng`, which does the same but with scientific notation
+- all of them are available with precision, e.g. `|nf3` or `|ng6`, up to 10
+
+Filters cannot be chained, but can be called on complex expressions, such as
+```
+so the final result is
+$$
+    (§ (sin(a + b) * (c^3))|f3 §).
+$$
+```
+
+Note the outermost pair of parentheses, these are necessary, otherwise the filter would only bind to `(c^3)`.
 
 ## Constants
 DGS maintains an internal database of physical constants in `core/data/constants.yaml`.
-These are available as a global variable `const`.
+These are made available to authors as a global variable `const`.
+Please do not 
 
 ```
 (§ const.gforce.exact §)
@@ -59,7 +73,7 @@ There are four keys associated with every constant:
 The preferred symbol for the constant, in TeX notation (use underscores for subscript or `\Symbol`s).
 This should always be enclosed in `$...$` for TeX output.
 
-#### Value
+#### Magnitude
 The value of the constant, with the highest available precision.
 
 #### Unit
@@ -84,5 +98,8 @@ becomes
 ### `exact`
 
 ### `approx`
+Use for obtaining an approximated value (truly rounded, not just a visual representation).
+This is useful for simplified calculations, for instance in problems where g = 10 m/s²,
+because using the precise value would not contribute anything interesting or important.
 
 ### `full_approx`
