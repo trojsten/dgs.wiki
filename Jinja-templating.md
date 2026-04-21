@@ -3,6 +3,8 @@ This is built from the local `meta.yaml` file, and includes the module constants
 
 ## Values
 If there is a `values` dict provided, all of its keys are available in the local context.
+These may be integers, floating-point numbers, strings or physical variables,
+that will be parsed and preprocessed by `pint`.
 
 File `meta.yaml`:
 ```
@@ -10,6 +12,9 @@ values:
     a: 57
     b: 3.415e11
     c: 1.2e-33
+    V_0:
+        magnitude: 1.5
+        unit: "litre"
 ```
 
 you may write
