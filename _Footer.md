@@ -1,1 +1,1 @@
-ⓒ Kvík 2016-2022
+🄯 Martin 'Kvík' Odokienko 2016-2026
