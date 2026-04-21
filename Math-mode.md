@@ -47,10 +47,13 @@ Keep your lines short at all times. Break at `=` signs or operators and move the
 ```
 So the total impulse is
 $$
-    \Delta v_{\mathrm{II}}
-        = \Delta v_{\mathrm{IIab}} + \Delta v_{\mathrm{IIc}}
-        = \left(\sqrt{\frac{2\xi}{\xi + 1}} + \sqrt{\frac{1}{\xi}}
-            - \sqrt{\frac{2}{\xi\left(\xi + 1\right)}}\right) v_1.
+    \FDiff{v_{\mathrm{II}}} =
+    \FDiff{v_{\mathrm{IIab}}} + \FDiff{v_{\mathrm{IIc}}} =
+    \left(
+        \sqrt{\frac{2\xi}{\xi + 1}} +
+        \sqrt{\frac{1}{\xi}} -
+        \sqrt{\frac{2}{\xi\left(\xi + 1\right)}}
+    \right) v_1.
 $$
 ```
 
