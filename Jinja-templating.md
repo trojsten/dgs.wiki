@@ -34,6 +34,7 @@ values:
          unit: "kg/m^3"
 eq:
     newton: "F = m \cdot a"
+```
 
 ## Values
 If there is a `values` dict provided, all of its keys are available in the local context.
