@@ -44,17 +44,18 @@ Different tasks call for different modules, structures and templates.
 ### `core`
 This is the core of DeGeŠ.
 
-#### `fonts`
-DeGeŠ uses local, not system-wide fonts.
+#### `assets`
+Mostly to use local, not system-wide fonts.
 
 #### `i18n`
 Contains language-specific redefinitions and overrides (for instance decimal point vs comma).
 
-#### `tex`
+#### `latex`
 
 - `core.tex` required packages and general settings
 - `hacks.tex` contains various temporary or permanent hacks that try to circumvent the limitations of TeX. It should be shrinking slowly but the opposite is true. But one can dream...
-- `fonts.tex` (from `fonts/`)
+- `math.tex` is a standalone pack of macros that aim to simplify the life of a document writer
+- `fonts.tex` (include fonts from `assets/`)
 
 #### `utilities`
 Python scripts and base classes for context builders.
