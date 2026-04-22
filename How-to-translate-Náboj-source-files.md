@@ -20,7 +20,8 @@ Use Unix line endings (`LF`), not Windows (`CRLF`) nor Macintosh (`CR`).
 Next, we may add...
 ```
 
-  - Block math should be attached to the preceding paragraph, but not to the following one. It is considered to be a normal sentence, so it should end with a comma or a full stop.
+  - Block math should be attached to the preceding paragraph, but not to the following one.
+    It is considered to be a normal sentence, so it should end with a comma or a full stop.
 ```
 ...we may conclude that
 $$
@@ -39,7 +40,8 @@ $$
 and this proves Pythagoras was actually right.
 ```
 
-  - In math, please break lines **before** operators (only if the line would be too long otherwise)
+  - In math, please break lines **after** operators (if the line would be too long otherwise).
+    Often, splitting into smaller lines improves clarity a lot.
 ```
 $$
     S =
@@ -49,8 +51,8 @@ $$ {#eq:circle:S}
 ```
 
 ### Quotation marks
-Please keep quotation marks as `"` characters (`\x22`). DeGeŠ will automatically find opening and closing quotation marks and
-replace them with appropriate symbols for the selected language.
+Please keep quotation marks as `"` characters (`\x22`). DeGeŠ will automatically
+find opening and closing quotation marks and replace them with appropriate symbols for the selected language.
 
     Тинка уже 2 недели валяется на "пляже" в тропических областях.
 
@@ -59,7 +61,7 @@ will be output as Тинка уже 2 недели валяется на «пл�
 ### SI units
 The `siunitx` package is configured for every language.
 You should always use dots `.` as decimal separators in `\qty` and `\num` commands, they will be output correctly in the PDF files.
-In Russian or Farsi keep units as original, they will be output in the appropriate script.
+In non-Latin scripts you should keep units as original, they will be output in the appropriate script.
 
 ```
 \qty{2.5}{\kilo\gram\per\metre}
@@ -69,7 +71,7 @@ will be output as 2.5 кг/м in Russian and 2,5 kg/m in Czech.
 
 ## TL;DR
 
-### Please do translate
+### Please **do** translate
   - direct text, wherever applicable
   - picture captions:
     
@@ -81,8 +83,16 @@ should become
 ```
 ![Freddieho nadzvukové auto](supercar.svg}{#fig:freddycar height=40mm}
 ```
-  
-### Please do not translate
+
+### You _may_ translate
+
+- subscripts / superscripts (although generally it's better not to touch them)
+- variable names
+
+
+### Do **NOT** translate
+Changing these macros / commands / control sequences will break your build.
+Also, please stick to English when creating new ones.
 
  - custom tags such as `@E` themselves
  - LaTeX commands, such as `\text`, `\left(`, `\right)`, `\mathrm`, `\begin{aligned}`, `\end{aligned}`...
