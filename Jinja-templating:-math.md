@@ -8,9 +8,10 @@ so you can reuse them across all translations. Try doing **that** in Word!
 Equations can be displayed in various ways:
 
 - as inline math, no frills.
-- as display math, complete with an equation number
-an anchor is automatically generated for block math, using the name of the fragment
-as defined in `meta.yaml`.
+- as display math with `|disp`, which renders a complete math block,
+with an equation number. Also an anchor is automatically generated for block math,
+using the name of the fragment as defined in `meta.yaml` and the leaf's name
+in order to avoid potential collisions.
 
 So 
 ```
