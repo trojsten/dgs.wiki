@@ -19,6 +19,10 @@ eq:
     newton: |
         F = ma
 ```
+rendered with
+```
+(§ eq.newton|disp §)
+```
 becomes
 ```
 $$
