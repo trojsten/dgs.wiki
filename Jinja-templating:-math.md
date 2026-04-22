@@ -1,0 +1,27 @@
+DGS can define fragments of math to be reused in the local context.
+
+The equations are evaluated in two passes, and thus it is also possible to use
+[[variables|Jinja templating: variables]] defined in `values` from within those equations,
+so you can reuse them across all translations. Try doing **that** in Word!
+
+### Filters
+Equations can be displayed in various ways:
+
+- as inline math, no frills.
+- as display math, complete with an equation number
+an anchor is automatically generated for block math, using the name of the fragment
+as defined in `meta.yaml`.
+
+So 
+```
+eq:
+    newton: |
+        F = ma
+```
+becomes
+```
+$$
+    F = ma
+$$ {#eq:gravity:newton}
+```
+automatically. You do not have to write the complex anchor notation yourself anymore.
