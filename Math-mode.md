@@ -12,13 +12,14 @@ For fractions use `$\frac{numerator}{denominator}$`. Do not use `dfrac` unless a
 ## Braces
 Please restrict yourself to round braces. For correct sizing, use `\left(` a `\right)`, except in simple functions like `f(x)`.
 ```
-$\left(x+y\right)^3 = x^3 + 3x^2y + 3xy^2 + y^3$
+$\left(x + y\right)^3 = x^3 + 3x^2y + 3xy^2 + y^3$
+```
+or the equivalent shorthand
+```
+$\lr{x+y}^3$.
 ```
 
-Absolute values are written similarly:
-```
-$\left|x^2 - 1\right|$
-```
+Other paired delimiters are written similarly (`\Abs`, `\Floor`, `\Ceil`, ...).
 
 ## Block mathematics
 Always keep block mathematics as blocks. The equation is a part of a sentence, and must use proper punctuation.
