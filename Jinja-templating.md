@@ -10,6 +10,13 @@ that can be used in any computation. While Jinja2 is not Turing-complete,
 all simple expressions are supported. Loops and iterations are possible
 but clunky at the moment, so we do not recommend using them.
 
+The resulting context is a mapping (a Python dictionary) that can be used with custom Jinja syntax:
+
+- `(§ variable|filter §)` for inclusion of a variable (optionally with a filter),
+- `(@ command @)` for Jinja commands, such as loops or conditionals
+  (see [Jinja documentation](https://jinja.palletsprojects.com/en/stable/) for details),
+- `@J ...` as above, but the whole line will be processed as Jinja.
+
 ## Leaf metadata
 The local context is stored in `meta.yaml` and its schema is specified
 in the module definition. For instance Náboj problems store the list of
