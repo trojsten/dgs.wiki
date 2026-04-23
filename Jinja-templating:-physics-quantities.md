@@ -6,16 +6,23 @@ A physical quantity has a magnitude (a real numbered value) and an associated di
 If the builder encounters a dictionary with two special keys, it will attempt
 to construct a corresponding `PhysicalQuantity` objects from it:
 
-### Magnitude
+### Keys
+#### Magnitude
 The magnitude of the quantity. The value is treated as exact.
 
-### Unit
+#### Unit
 The physical unit associated with the quantity, defined in the `pint` format.
 `pint` is pretty liberal in what in accepts, `metre / second^2` and `m/s^2` both work.
 
-### Aliases
+#### Aliases
 By default the quantity should be referred to by its key, which should be a simple alphanumeric identifier.
 If present, the key `aliases` (`list[str]`) will make the quantity available under additional names.
+
+### Constructor
+You can construct a new quantity on the fly with `Q` like
+```
+@J set q = Q(5, 'kg')
+```
 
 ## Physical constant
 A constant is a quantity with an associated symbol and preferred minimal precision.
