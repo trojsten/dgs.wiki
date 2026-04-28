@@ -19,14 +19,17 @@ eq:
     \right)
 ```
 
+YAML supports both single and double quotes, but they behave differently: to avoid the need to double-escape
+backslashes, use blocks or single quotes.
+
 ### Filters
 Equations can be displayed in various ways:
 
-- without a filter as inline math, no frills;
-- as display math with `|disp`, which renders a complete math block,
-with an equation number. Also an anchor is automatically generated for block math,
-using the name of the fragment as defined in `meta.yaml` and the leaf's name
-in order to avoid potential collisions;
+- without a filter as inline math, no frills, just wrapped in `$...$`;
+- as display math with `|disp`, which renders a complete `$$...$$` math block,
+  with an equation number. Also an anchor is automatically generated for block math,
+  using the name of the fragment as defined in `meta.yaml` and the leaf's identifier
+  in order to avoid potential collisions;
 - as aligned math with `|align`, which is same as `disp` but with additional `\begin{aligned} ... \end{aligned}`.
 
 So the example from before rendered with
@@ -39,12 +42,13 @@ F = ma
 ```
 but
 ```
-(§ eq.newton|disp §)
+...so we can conclude that
+(§ eq.newton|disp('.') §)
 ```
 becomes
 ```
 $$
-    F = ma
+    F = ma.
 $$ {#eq:gravity:newton}
 ```
-automatically. You do not have to write the complex anchor notation yourself anymore.
+automatically. You need not write the complex anchor notation yourself anymore.
