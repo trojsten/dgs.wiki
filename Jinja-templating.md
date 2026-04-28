@@ -1,4 +1,4 @@
-By default, each DGS leaf file is able to process its associated context.
+aBy default, each DGS leaf file is able to process its associated context.
 This is built from 
 
 - local `meta.yaml` file, which contains variables for the particular file,
@@ -12,10 +12,29 @@ but clunky at the moment, so we do not recommend using them.
 
 The resulting context is a mapping (a Python dictionary) that can be used with custom Jinja syntax:
 
-- `(§ variable|filter §)` for inclusion of a variable (optionally with a filter),
+- `(§ variable|filter1(parameters1)|filter2(parameters2) §)` for inclusion of a variable (optionally with a filter with parameters),
 - `(@ command @)` for Jinja commands, such as loops or conditionals
   (see [Jinja documentation](https://jinja.palletsprojects.com/en/stable/) for details),
 - `@J ...` as above, but the whole line will be processed as Jinja.
+
+## Why is it useful?
+Admittedly, it is more difficult
+
+### Single source of truth
+There is a single source of truth for all problems, solutions and their translations.
+If you are using Gnuplot, Python or `tikz` for generating images, template tags
+can be also included in those, and their renders are updated automatically as well.
+
+### Sanity checking
+DGS can compute the result of your problem for you, checking the physical dimension
+of all intermediate results. While it is not able to catch all thinkable inconsistencies
+and problems, it can eliminate some common mistakes.
+
+### Formatting
+Markdown, TeX and HTML are all rather verbose and often require a lot of redundant manual formatting.
+While sometimes this is an advantage, sometimes it is not.
+Many tokens can be generated and checked automatically and errors caught earlier in the rendering process.
+Also many stylistic rules can be enforced at a lower level.
 
 ## Leaf metadata
 The local context is stored in `meta.yaml` and its schema is specified
