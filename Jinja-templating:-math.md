@@ -7,11 +7,12 @@ so you can reuse them across all translations. Try doing **that** in Word!
 ### Filters
 Equations can be displayed in various ways:
 
-- as inline math, no frills.
+- without a filter as inline math, no frills;
 - as display math with `|disp`, which renders a complete math block,
 with an equation number. Also an anchor is automatically generated for block math,
 using the name of the fragment as defined in `meta.yaml` and the leaf's name
-in order to avoid potential collisions.
+in order to avoid potential collisions;
+- as aligned math with `|align`, which is same as `disp` but with additional `\begin{aligned} ... \end{aligned}`.
 
 So 
 ```
@@ -20,6 +21,14 @@ eq:
         F = ma
 ```
 rendered with
+```
+(§ eq.newton §)
+```
+renders as
+```
+$F = ma$
+```
+but
 ```
 (§ eq.newton|disp §)
 ```
