@@ -25,16 +25,23 @@ There is a single source of truth for all problems, solutions and their translat
 If you are using Gnuplot, Python or `tikz` for generating images, template tags
 can be also included in those, and their renders are updated automatically as well.
 
+### Consistency
+Values of constants are universally set and do not have to be looked up or typed in separately.
+It is fairly straightforward to have them added in the global context processor.
+
 ### Sanity checking
-DGS can compute the result of your problem for you, checking the physical dimension
-of all intermediate results. While it is not able to catch all thinkable inconsistencies
-and problems, it can eliminate some common mistakes.
+DGS can often compute the result of your problem for you as well. It is also possible to
+validate the physical dimension of all intermediate values as the computation will not proceed if anything fails to convert,
+and the dimension can be also computed automatically.
+While the system is not able to catch all thinkable inconsistencies and problems, it can eliminate many common mistakes.
 
 ### Formatting
 Markdown, TeX and HTML are all rather verbose and often require a lot of redundant manual formatting.
-While sometimes this is an advantage, sometimes it is not.
+While sometimes this is an advantage, sometimes it is detrimental.
 Many tokens can be generated and checked automatically and errors caught earlier in the rendering process.
 Also many stylistic rules can be enforced at a lower level.
+
+For instance, it is no longer necessary to write equation labels, such as `{#eq:problem_name:result}& manually.
 
 ## Leaf metadata
 The local context is stored in `meta.yaml` and its schema is specified
@@ -42,30 +49,34 @@ in the module definition. For instance Náboj problems store the list of
 authors and tags that specify area of physics relevant to the problem.
 
 For templating, two keys are important, as their contents will be made available inside the template.
-These are `values`, for variables that can be accessed inside the document,
-and `eq`, which contain equations or other fragments of math to be used.
+These are `values`, for [[variables|Jinja templating: variables]] that can be accessed inside the document,
+and `eq`, which contain [[math fragments|Jinja templating: math]] to be used.
 This is especially useful for multilingual documents where certain parts,
 like equations, are often included in multiple translations verbatim.
 
-A typical `meta.yaml` file might look like this:
+A `meta.yaml` file might look like this:
 ```
 authors: ["Pat", "Mat"]
 tags: ["statics", "troll"]
 values:
-    d:
-         magnitude: 1.5
-         unit: "metre"
-    q:
-         magnitude: 3.14
-         unit: "kg/m^3"
+  name:
+    "Albert"
+  age:
+    13      
+  d:
+     magnitude: 1.5
+     unit: "metre"
+  rho:
+     magnitude: 3.1416
+     unit: "kg/m^3"
 eq:
-    newton: "F = m \cdot a"
+  newton: "F = m \cdot a"
 ```
 
 ## Values
 If there is a `values` dict provided, all of its keys are available in the local context.
 These may be integers, floating-point numbers, strings or physical variables in special
-dict format, which are parsed and preprocessed by `pint` into `PhysicalQuantity` objects.
+dict format, which are parsed and preprocessed by `pint` into `PhysicsQuantity` objects.
 
 File `meta.yaml`:
 ```
@@ -115,7 +126,7 @@ In addition to them, `dgs` also provides simple formatting shorthands:
 - `numgen` or `ng`, which does the same but with scientific notation
 - all of them are available with specific precision, e.g. `|nf3` or `|ng6`, up to 9
 
-Filters cannot be chained, but can be called on complex expressions, such as
+Filters can be chained, and can be called on complex expressions, such as
 ```
 ...so the final result is
 $$
