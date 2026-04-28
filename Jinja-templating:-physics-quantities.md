@@ -8,18 +8,22 @@ to construct a corresponding `PhysicalQuantity` objects from it:
 
 ### Keys
 #### Magnitude
-The magnitude of the quantity. The value is treated as exact.
+The magnitude of the quantity (integer or floating-point number). The value is treated as exact.
+Symbolic magnitudes like `pi` or `e` are not allowed and must be written in full or computed. 
 
 #### Unit
 The physical unit associated with the quantity, defined in the `pint` format.
 `pint` is pretty liberal in what in accepts, `metre / second^2` and `m/s^2` both work.
+If, for whatever reason, you need a *named* dimensionless quantity, use `1` as unit.
 
 #### Aliases
-By default the quantity should be referred to by its key, which should be a simple alphanumeric identifier.
-If present, the key `aliases` (`list[str]`) will make the quantity available under additional names.
+By default the quantity should be referred to by its key, which should be a simple
+alphanumeric identifier, `[A-Za-z][A-Za-z0-9_]*`.
+If present, the key `aliases` (`list[str]`) will make the quantity available under additional names,
+subject to same restrictions.
 
 ### Constructor
-You can construct a new quantity on the fly with `Q` like
+You can also construct a new quantity inside the document or preamble with the constructor `Q(magnitude, unit)`:
 ```
 @J set q = Q(5, 'kg')
 ```
@@ -31,7 +35,7 @@ In addition to `magnitude` and `unit`, there are two more keys associated with a
 
 ### Symbol
 The preferred symbol for the constant, in TeX notation (use underscores for subscript or `\Symbol`s).
-This should always be enclosed in `$...$` for TeX output.
+This should always be enclosed in `$...$` in the source for TeX output but not in the definition.
 
 ### Digits
 A positive integer: the number of valid digits to be preferrably used.
@@ -62,13 +66,14 @@ becomes
 \qty{6.6743e-11}{\newton\per\kilo\gram\squared\per\metre\squared}
 ```
 
-### `magnitude`
+### `mag`
 Only the magnitude is output, without any units.
 Most of the time you should not be using this (the primary purpose is to let `pint`
 handle and verify the dimensions for you) but at times you might want to
 render the unit in full words manually or something like that.
 
 ### `approx`
-Use for obtaining an approximated value (truly rounded, not just a visual representation).
+Use for obtaining an approximated value (truly rounded, not just a printable representation).
 This is useful for simplified calculations, for instance in problems where g = 10 m/s²,
 because using the precise value would not contribute anything interesting or important.
+The value is rounded to the precision of `digits` decimal places.
