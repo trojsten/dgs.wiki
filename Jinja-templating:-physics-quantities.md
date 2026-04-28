@@ -49,7 +49,7 @@ Put together, we have
     unit: 'second'
   gravity:
     magnitude: 6.674e-11
-    unit: "kg^-1 m^3 s^-2"
+    unit: "N kg^-2 m^-2"
     symbol: G
     digits: 4
     aliases: ['G']
