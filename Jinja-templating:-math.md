@@ -52,3 +52,12 @@ $$
 $$ {#eq:gravity:newton}
 ```
 automatically. You need not write the complex anchor notation yourself anymore.
+Finally there is a couple of shorthands in the form `|dispX` = `|disp('Y') `, where `X` is one of
+
+| char X | equivalent Y | meaning | usage | renders as |
+|:--:|:---:|----:|----:|-----:|
+| d | . | dot | `\|dispd` | `\|disp('.')` |
+| c | , | comma | `\|dispc` | `\|disp(',')` |
+| s | ; | semicolon | `\|disps` | `\|disp(';')` |
+| q | ? | question mark | `\|dispq` | `\|disp('?')` |
+| e | ! | exclamation mark | `\|dispe` | `\|disp('!')` |
