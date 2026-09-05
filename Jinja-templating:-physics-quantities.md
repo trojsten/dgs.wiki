@@ -23,9 +23,10 @@ If present, the key `aliases` (`list[str]`) will make the quantity available und
 subject to same restrictions.
 
 ### Constructor
-You can also construct a new quantity inside the document or preamble with the constructor `Q(magnitude, unit)`:
+You can also construct a new quantity inside the document or preamble with the constructor `PQ(magnitude, unit)`.
+Optionally if a printable name is needed, it can be set with `alias`:
 ```
-@J set q = Q(5, 'kg')
+@J set m1 = PQ(5, 'kg').alias('m_1')
 ```
 
 ## Physical constant
